@@ -1,35 +1,149 @@
 {
-  "updated": "2026-12-09T20:21:34Z",
+  "updated": "2026-12-10T22:15:25Z",
   "movements": [
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
+      "type": "press",
+      "who": "Mandrake",
+      "title": "Small enzymes, big ambitions: Mandrake Bio targets a breakthrough in crop gene editing",
+      "source": "AgFunderNews",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUGptT3Y5TkJTR1dVSHVwNlZWWnBfOFJYTnkwY1hRSW4zNWFHYS1tNHZoamo1eWtmTWZPQUhSR19SSGFuSjVqWmI1R0Z0b0xpNldmN2t6eXVRZDhjV0dObTlUcmFNd0JLQzk2YWFnU1JZT0xkNmZyaklpNEZjT0xoOXR3Rk9QOXZBSF83WEZNMUhPdTduZVR5RXB2YkFRR0FLdmcydVdvbFdieVk1TXc?oc=5",
+      "entity": "Mandrake",
+      "entkind": "competitor"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "press",
+      "who": "Mandrake",
+      "title": "Mandrake Bio opens its genome datasets for AI-led gene editing",
+      "source": "BusinessLine",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbGJxWjR0NDZJbjFpYU5HWkFBdHZRREJ5Mm04ZDRiQllDTUtIZGJGaHA5eVVZbFY4bV8yRFpXNjBRSHo4WVBITVdscnpra2EtWjVyZzAzcjFwUWExQ2RRQzB2S3pPVGFzM096SURMZGM5YkJOa1BrV2lfWXJzdEstNUZrMXU4U1o1VjRwNEhPVmV5aE5oWU43UGVXTVNzNXFYclZjM0lFb2J0UkdlZTFQaGQ0QlpUQTFpTGZ6S2lra3NGMzFYak9iQzJFRDV5SE9BeGd1bXlfek3SAd8BQVVfeXFMUHRPcHlzYWs4Q0tmU2p3QkxpX3EyY093QmFjTEczMXdGRU94bk13cVhEbDN5RHBXR0N4cWVZcHk1V1ZPWFZ1WDhrNjkwME03UWxiY0dNa2ZDeVNwamlVWEdUX0pMekg0R3ptMkliYzB4YnBGT1Z6N2xnMF92REZuUUpKSjJlVjdFMUVxdkd6VE5zOFdJbHFncjFKazJaLXNpUmFSS3ViYnNFaUtHNkZzd3h5QllKNjB2ZFVvWjAxOWZteG1nVzJlVTRENVZQVkduS0dJbnZWSHB6OEVTNDVwNA?oc=5",
+      "entity": "Mandrake",
+      "entkind": "competitor"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "press",
+      "who": "Mandrake",
+      "title": "Mandrake Bio Opens TerraBase Protein Data for AI Research",
+      "source": "Voice of Healthcare",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTnZ4bWdMSTR0MkRUVi1wLXphS0ppaDRmNmtCZ3NkdDVHR244NlZQZDJQM3RjczktUHNjcC0ta0ZTa0EzQ29iZFJqQ2hKUFV0STA4cHFlRURra2kyM2EzY2F6V2J2dGJTWWUyN2RWZ1pjaVZJU2M5RG1LMVIzb0IwNC1VMnFSM3l5LUYyeHpiaHF2V25hbWVSREx2YUk?oc=5",
+      "entity": "Mandrake",
+      "entkind": "competitor"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "press",
+      "who": "Mandrake",
+      "title": "Mandrake Bio Open-Sources Protein Catalogues for AI-Driven Gene Editing",
+      "source": "NUFFOODS Spectrum",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeFFUQjBuZnJ0Q2FGcVptb2ZKdFJIR3c0Rzg4RmY0Yktqbjc2RHoxam9NUlR3TjY2aHl4Y1hrTm1hakVQU2xTOXlFMUlGV3ZzWFVlaUNiRmp6RFlyS2dNV1NHLVQ4UHp6TVZxdVJZMXRRQWFQZHdWRGxZd1hTelA2cnZaT3ZNQlpmMHo5MWdlekY4enFSM2lyT0JMVmJTWk9UbFFxUzRBMHJvZjRyWkZaa1ZQeDBjcDdJdHc?oc=5",
+      "entity": "Mandrake",
+      "entkind": "competitor"
+    },
+    {
+      "date": "2026-12-10",
       "type": "press",
       "who": "Prime Medicine",
-      "title": "Prime Medicine (NASDAQ:PRME) Stock Price Up 7.7% - Should You Buy?",
-      "source": "MarketBeat",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQ2ZFbnJSMmk2Um43M25MYUE1ZDV5dXJ1UFZrZXpPemxTT1l6OUl2dDg2cGNjRDU5U2pwU3V0bUpkNS1aS3pLQ2paSWVHaDdtdmp2NWQwc1Z4bmJUMVE1M042aUVsVTl6ci1YMk42b2tsRGJBbTduTVJaMDhOaXpDSFk4dkRjWU5oeEJubVc5Z0NhWmZvck5vZnZpaU5PRFBHdDROYTVsQnFKeU5FaTVienVSRld1bm15cXJv?oc=5",
+      "title": "Form 4 Prime Medicine Inc: Svetlana Ni Makhni (CFO) For: 8 December",
+      "source": "Investing.com Canada",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWkxjeXBfNlNFVzUxYXFyS1V0dUU5TkRCRloxUlpQdm55Qmpfbmk0Y1hmaV9HRTJtNVlqWGZWdkxMdU94RmU3bnZ3STd3bS1iZEFQclEySE1oWXVLR3RLdWFaZjh2T1lvUTJXRW1wT1hIckdMWHc4SVo1bTdXT05ZTTRZVmlJRHBKZkxsQnJhWFRmZGZ3MTZZU1JXcUJvaXZNSk5ndkdtYmc4c1JUM1B6U0g3c1dzMDVUSGJwUDlyNF92Zw?oc=5",
       "entity": "Prime Medicine",
       "entkind": "competitor"
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
+      "type": "press",
+      "who": "Beam Therapeutics",
+      "title": "Cathie Wood’s ARK Invest Doubles Down On XE, BEAM, CRSP, KTOS Stocks — Offloads AMD, NVDA, PLTR, SHOP",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQYVdYOXAzQW9jVXo0T3R1bGVsd2M2QXhyT043VUIzTTlwNGNLR0RpYzRwdExkYVNHRExiVXJBdDkzNExXdDRybjZiMEJLTXA2a3RZVG5wMXdURmxDX2t0TGNVTENXNVM0b3lvREFZY0Qyb2ZHS1hRMkVQV0pkdEVkMHZodDRmejBKX25ReERZRkRaMDdONnZoVVhGbk1HeUFmNWZtaVQ0OHFVU0pzZXlUdV9jdTQ2U0J4V0pRbjhBMjZVazR4cGNVby1IUzdNWHphWjZkTnRfbmRRWnpmZTQ1a1NvQjZTd1F4N3c?oc=5",
+      "entity": "Beam Therapeutics",
+      "entkind": "competitor"
+    },
+    {
+      "date": "2026-12-10",
       "type": "press",
       "who": "Intellia",
-      "title": "Intellia Therapeutics: A Strong Drug, Already Priced For Its Launch (NASDAQ:NTLA)",
-      "source": "Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZmM5OThxZ2hFSGwyLW5pWHM2bmYxRER1Qmc2SEdxb3hwbjlEeWZIR0s3VlZ3RnB1Szc0WlNxNUM0c2hEaWs3TjFILURobzBFdEtsY2swRkhyaVh3aXF4QWtsR0FZSlV2SEhMc2FLaDZVLUJNY1hPNlZmY3VkbU15a3lYMzUzdnNGRTlUa1ZLNVRSd3hSTVNiQnNGdmlxTDNXYjBkOFJoMnpRZw?oc=5",
+      "title": "Intellia Therapeutics Stock Short Interest Falls to 38.45%",
+      "source": "Quiver Quantitative",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON3p5S2x1MWpxVFZwS0VBQjV2aWhyWU9Ea0ZJUGRLY3YyNDhjdktxMktaeUVFQnRTd1pRUFJYbnVBR2diUk1EZXRvcjVFYU5DQUV3WmFFekNxWWRreGxtMjlrd0lwUVVvcHZDRmx4UUE2MlRWZzFwSFR1eG53SE9IRVpXVWxJdml4eWhqa2JpaUs4NXNfZTRhZg?oc=5",
       "entity": "Intellia",
       "entkind": "competitor"
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "type": "press",
-      "who": "Intellia",
-      "title": "Intellia Therapeutics, Inc. (NTLA) Options Chain - Yahoo Finance",
-      "source": "Yahoo! Finance Canada",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdXZnTGJ4SzhadnM2dm1aTi1kdmt5b1Jscm1rYlpfSlUtRm54TzRFR0VGLVNMNDhUdGdvZDd1dFZwb01uTXoyQk1nOXJXMkljbExEbmsxRmdjNmpQamcwX1l4dy1QeWpNcW9BbHlVQS10OUR5TnV5eFpiYzMxR21pS1Nfb19QWWNkT2NNVER1MWlIZw?oc=5",
-      "entity": "Intellia",
-      "entkind": "competitor"
+      "who": "Nathan Benaich",
+      "title": "Introducing Black Forest Labs Robotics",
+      "source": "Air Street Press",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yQWViaFRDU0E0clM0OEY2WGZ1TEdidW14VzVJaUhCZUhMejZhcHhwVm0wdWVwek5mOVVTLUVRaVVST1ZYc0cwMVdLQmxkRk9NMXdYVTNYYlRPcnJMaW9lR2NQRVBlV2pVSXMzWGI5UQ?oc=5",
+      "entity": "Nathan Benaich",
+      "entkind": "person"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "social",
+      "who": "bioRxivpreprint",
+      "title": "Spiders run on large-scale complex terrain with similar speeds but more variable gaits than across flat surfaces https://www.biorxiv.org/content/10.6…",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/biorxivpreprint.bsky.social/post/3n4duwipblv25"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "social",
+      "who": "bioRxivpreprint",
+      "title": "EasyClone-Dh: Establishing Debaryomyces hansenii as a Chassis for Synthetic Biology and Industrial Bioproduction https://www.biorxiv.org/content/10.6…",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/biorxivpreprint.bsky.social/post/3n4duvhbesd23"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "social",
+      "who": "bioRxivpreprint",
+      "title": "Structure-Activity Relationships of ERDRP-0519 Analogues as Inhibitors of Nipah Virus https://www.biorxiv.org/content/10.64898/2026.12.08.771685v1",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/biorxivpreprint.bsky.social/post/3n4duufahku25"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "social",
+      "who": "bioRxivpreprint",
+      "title": "Breeding bird communities in pine and oak forests in the south of the Central Russian Upland https://www.biorxiv.org/content/10.64898/2026.12.08.7722…",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/biorxivpreprint.bsky.social/post/3n4dt7obhjf2k"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "social",
+      "who": "bioRxivpreprint",
+      "title": "Intramembranous osteoblast maturation involves NEDD4-dependent regulation of Wnt signalling https://www.biorxiv.org/content/10.64898/2026.12.07.77202…",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/biorxivpreprint.bsky.social/post/3n4dt6u2o7d23"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "social",
+      "who": "Sergey Ovchinnikov",
+      "title": "and opening a PR to fix 70 bugs in colabfold-cuda! (7/5).",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/sokrypton.org/post/3n4bitgpduk22"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "social",
+      "who": "Sergey Ovchinnikov",
+      "title": "Thanks to Amir Shanehsazzadeh, @richardshuai.bsky.social and @anthropic.com for validating the results (6/5).",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/sokrypton.org/post/3n4bitfmmk222"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "social",
+      "who": "Dominik Handler",
+      "title": "Thanks for this great new tool! I ran a quick benchmark against canonical AF3 on 80 protein pairs × 10 seeds (up to 1,200 tokens), ranging from stron…",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/sokrypton.org/post/3n4bbl3svp22w"
     },
     {
       "date": "2026-12-09",
@@ -51,73 +165,9 @@
       "date": "2026-12-09",
       "type": "social",
       "who": "Sergey Ovchinnikov",
-      "title": "We have c++/cuda implementations for: AlphaFold3, Boltz-2, Chai-1, Protenix-2, IntelliFold-2, RoseTTAFold3, OpenDDE-v1 and 2, OpenBind-0, Mol-1, ESMF…",
-      "source": "Bluesky",
-      "url": "https://bsky.app/profile/sokrypton.org/post/3n47dupwudk2z"
-    },
-    {
-      "date": "2026-12-09",
-      "type": "social",
-      "who": "Sergey Ovchinnikov",
-      "title": "But that is not the end of kernels, if you focus on just the folding times, pallas kernels can be just as fast as native cuda code (4/5).",
-      "source": "Bluesky",
-      "url": "https://bsky.app/profile/sokrypton.org/post/3n47dupb42c2z"
-    },
-    {
-      "date": "2026-12-09",
-      "type": "social",
-      "who": "Sergey Ovchinnikov",
-      "title": "Allowing inference up to 24k length on 8 GPU (3/5).",
-      "source": "Bluesky",
-      "url": "https://bsky.app/profile/sokrypton.org/post/3n47duoku522z"
-    },
-    {
-      "date": "2026-12-09",
-      "type": "social",
-      "who": "Sergey Ovchinnikov",
       "title": "We've made structure prediction 7–26× faster by dropping python/jax/pytorch & going directly to c++/cuda using Claude & Gemini Full story: sokrypton.…",
       "source": "Bluesky",
       "url": "https://bsky.app/profile/martinpacesa.bsky.social/post/3n47dunkhys2z"
-    },
-    {
-      "date": "2026-12-09",
-      "type": "social",
-      "who": "bioRxivpreprint",
-      "title": "Azoreductase-mediated electron transfer drives pyocyanin resistance and enhances facilitated fermentation https://www.biorxiv.org/content/10.64898/20…",
-      "source": "Bluesky",
-      "url": "https://bsky.app/profile/biorxivpreprint.bsky.social/post/3n4b6plzjww2m"
-    },
-    {
-      "date": "2026-12-09",
-      "type": "social",
-      "who": "bioRxivpreprint",
-      "title": "Rewiring the soil-plant axis to strengthen grapevine resistance against trunk diseases: From soil microbiomes to systemic immunity in grapevine https…",
-      "source": "Bluesky",
-      "url": "https://bsky.app/profile/biorxivpreprint.bsky.social/post/3n4b6op24cq25"
-    },
-    {
-      "date": "2026-12-09",
-      "type": "social",
-      "who": "bioRxivpreprint",
-      "title": "16S rRNA gene sequencing for high-resolution and broad-coverage profiling of prokaryotic diversity https://www.biorxiv.org/content/10.64898/2026.12.0…",
-      "source": "Bluesky",
-      "url": "https://bsky.app/profile/biorxivpreprint.bsky.social/post/3n4b6nzekwx2k"
-    },
-    {
-      "date": "2026-12-09",
-      "type": "social",
-      "who": "bioRxivpreprint",
-      "title": "Spatiotemporal characterization of the faecal virome in wild rodents from the United Kingdom https://www.biorxiv.org/content/10.64898/2026.12.08.7710…",
-      "source": "Bluesky",
-      "url": "https://bsky.app/profile/biorxivpreprint.bsky.social/post/3n4b6nmb4ah2l"
-    },
-    {
-      "date": "2026-12-09",
-      "type": "social",
-      "who": "bioRxivpreprint",
-      "title": "ALON: Abundance-based latitudinal distribution assignment, applied to global ocean metagenomes https://www.biorxiv.org/content/10.64898/2026.12.09.77…",
-      "source": "Bluesky",
-      "url": "https://bsky.app/profile/biorxivpreprint.bsky.social/post/3n4b6n25bvu23"
     },
     {
       "date": "2026-12-09",
@@ -126,16 +176,6 @@
       "title": "A gene therapy biotech debuts with a MASH-targeting treatment",
       "source": "BioPharma Dive",
       "url": "https://www.biopharmadive.com/news/source-bio-gene-therapy-mash-fgf21/876771/"
-    },
-    {
-      "date": "2026-12-08",
-      "type": "press",
-      "who": "Beam Therapeutics",
-      "title": "Beam Therapeutics Inc. (BEAM) Stock Price, News, Quote & History",
-      "source": "Yahoo! Finance Canada",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KREhaWG92dWt3NGxaa0U1MUZPeG1CZjVXTWl3cGFRQmE4dE1NVVZ0V2JCdlBBX2EzbGt4S2tkak9sQWsyZGl5N1pGb0tmTjVQMVE?oc=5",
-      "entity": "Beam Therapeutics",
-      "entkind": "competitor"
     },
     {
       "date": "2026-12-08",
@@ -167,6 +207,16 @@
     },
     {
       "date": "2026-12-07",
+      "type": "press",
+      "who": "Intellia",
+      "title": "Intellia Therapeutics: Quantifying The Upside Of Its Commercial Inflection Point",
+      "source": "Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYlJHZWVMZGQ0RjMwY0NSQzFDNWpGXzFRMDJBa1lNMjU0ay12SWlnMjY0U0JNVDVZbDM5elhncFVyNGVRSzF3N1RYZ3ZocGg5LWREc29IelB5UWVBLTZEcWhlNzBESVpXNmNrTXNUQXdBa3NkdnE0NmxXaURVY2xuRS1xN2M5a0stdV9BZXhyZkxtTUE3enBKWG4yNjRKQ2hIaWcya1hKeUNUdjVZTVdwWDhMSHZMelBsZ3dTNg?oc=5",
+      "entity": "Intellia",
+      "entkind": "competitor"
+    },
+    {
+      "date": "2026-12-07",
       "type": "social",
       "who": "Mohammed AlQuraishi",
       "title": "Immensely excited for (and proud of!🙂) Alisia to be starting her own lab at EPFL! She is an amazing scientist, an awesome person, and will be a pheno…",
@@ -182,30 +232,12 @@
       "url": "https://bsky.app/profile/martinpacesa.bsky.social/post/3n43rtmcgno2b"
     },
     {
-      "date": "2026-12-07",
-      "type": "press",
-      "who": "BioPharma Dive",
-      "title": "Ultragenyx’s founding CEO to depart, lead new gene therapy startup",
-      "source": "BioPharma Dive",
-      "url": "https://www.biopharmadive.com/news/Ultragenyx-emil-kakkis-retire-amlogenyx-alzheimers-startup/876537/"
-    },
-    {
       "date": "2026-12-06",
       "type": "social",
       "who": "Shicheng Guo",
       "title": "Human and bacterial antiviral immunity share surprising similarities, tracing back billions of… PMID:42587116, Nature 2026, @Nature @OTSociety @NAR_O…",
       "source": "Bluesky",
       "url": "https://bsky.app/profile/martinpacesa.bsky.social/post/3n3z6u5pkxh27"
-    },
-    {
-      "date": "2026-12-05",
-      "type": "press",
-      "who": "Intellia",
-      "title": "Intellia Therapeutics Inc. Stock Grades | NTLA",
-      "source": "Barron's",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5dzN6RHJRdnVLY25wbUs5U0JvTkxvVnZLdEJrNWFsUEtyMTMzTFYyS3BkTnZkMEhneGhpN04tZTRIU0hrbDJFU1NmVThpXzhISUU1OVRiREdBYWxNLTRRZ21VSTJkQnZwVEZXOA?oc=5",
-      "entity": "Intellia",
-      "entkind": "competitor"
     },
     {
       "date": "2026-12-04",
@@ -242,16 +274,6 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTld4UnotQzJ3LTZsZjh4ZGtLMGxYam9jUG9pTzZmREdscnJaYm15U3g5WUdoUzI4bmFmc0VOY1pNTjlwb1ZjVGh4dmRIX3pnU243MGgxY2YtaUsxMGM4VzdNYlhYTU44cEt1M2VUVjI0UzV5R2lscEdRZnFhQkhPTERSSHhELTY3eGlnMGhoTHFfN21wZ0lRbTFB?oc=5",
       "entity": "Prime Medicine",
       "entkind": "competitor"
-    },
-    {
-      "date": "2026-12-03",
-      "type": "press",
-      "who": "Frances Arnold",
-      "title": "Alphabet director Frances Arnold sells $23,916 in stock",
-      "source": "Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcjZrb3JVeGxya1RwV2dBck1MU1ZfQkl5WkdQY0dLSGJzUmo0Mnp3QW41V01wTFdFcjZlQ2FjcFJ4UVVoWGFrakFESm5MOEI1QUgzSnh4YkxfMndfVDY4aVhVOS1FVHlXYlFFa25hdXY5SkFOSUE0T01lajhrVUIzckcydGVNTDZLYWh4NkNlVnVDVWdLMVZiQnMwWFBjREhMR01vRmluT00tbDZfTVI5Y3NvZWNZNHppUmc?oc=5",
-      "entity": "Frances Arnold",
-      "entkind": "person"
     },
     {
       "date": "2026-12-01",
@@ -314,6 +336,16 @@
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdGJXZVBZRDBVWV9IeHpwdHV5NVZTQWVMX2dDdFV5RDE0YmllbXdjcjdDMjVZLWRwUWpUaHZIRHJDNlBhQlhUOFJwX2duTjlqT1FJUkotTURhdTA5Z3NDUEVXU2EyVFhMbTVoaTUtcWNNQTRXRWdPaGR6UUpvNUZybTFB?oc=5",
       "entity": "David Liu",
       "entkind": "person"
+    },
+    {
+      "date": "2026-11-25",
+      "type": "press",
+      "who": "Beam Therapeutics",
+      "title": "Beam Therapeutics (BEAM) Could Be 84% Undervalued After Regulatory Timelines Sharpened",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWUZiZWIzSXNFSGwwZ0VtaEZrLUJhLTlLUVdvcWJPeHlOUEFMVzVkMjN2dDhJWFBPOXg2VU4yX1BxWGhyUHF6bGwxOWVhbnJTaklFZ0JLaWd6Y2U5d1Z6d0swaUZfSXM4NWFSaXNGd2NLQTRoeDFxUUotY3lodjVjNUN5b01LcDBSMFRWNzJGVVc4N0c2Ulc0?oc=5",
+      "entity": "Beam Therapeutics",
+      "entkind": "competitor"
     },
     {
       "date": "2026-11-25",
@@ -403,6 +435,16 @@
     },
     {
       "date": "2026-11-17",
+      "type": "press",
+      "who": "Intellia",
+      "title": "Intellia Therapeutics (NTLA), Why Is It Back In The Spotlight?",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQajJRaGR5R1FsVWdDdU1sNEdJX1RBU2pJUUZya3k2ZWFNV0FFWGlEUUVOQmxkN0VDX0g4b3FXUUs0WG9xVWpLV3BOcU01bVhwLUxrTFlkNkx3WHZUcXhXUE5ycUt2NnZQUVhzZGVIMDZ4MjVHcENkbTJaTTNmR3M4Y3FiZTZLWkppVjdkeDdKRXVBYlVjVW4xRy1zVTI?oc=5",
+      "entity": "Intellia",
+      "entkind": "competitor"
+    },
+    {
+      "date": "2026-11-17",
       "type": "social",
       "who": "Arc Institute",
       "title": "Predicting how a virus will mutate could help us design therapeutics to protect against potential variants. Two new tools from @brianhie.bsky.social …",
@@ -428,16 +470,6 @@
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WLWtISHAxQTdueDJQR3kwVVlRc1JIeGw5T3EwVzY5a1I1MnREcFdKUzFjSjA4OUM3UlZIVG5YakJMMUgxaHhvMVRjWlRWN1drTVowTUtWZTJqLV9VUUFHRGNicE1UMGRMLVNtbGs5OVo2TXdDamc?oc=5",
       "entity": "Johnny Hu",
       "entkind": "person"
-    },
-    {
-      "date": "2026-11-12",
-      "type": "press",
-      "who": "Beam Therapeutics",
-      "title": "Beam Therapeutics - Market Selling Promising Data Readouts Doesn't Add Up (NASDAQ:BEAM)",
-      "source": "Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcG1GWktQYWUxYTZ1VnBhT0RuOERRSnRRb0puQVZzQzZ0VExISURkUWxWZk5IcFprZzRRaG4zZUtiRjFkUFdzMUUwSXJxRnZNUzg2SlI5eXh2d3dDRGN1SUNxNGJCVHNRNndGakFnMlVHdGZBV3hreC1mME0wQ3RfZTZkVHIxUXhfYThBWm1ZNU1oS01zZDNkU0NiYTJGT2QwYTR5RXZwME5rMjFnTlR4dA?oc=5",
-      "entity": "Beam Therapeutics",
-      "entkind": "competitor"
     },
     {
       "date": "2026-11-12",
@@ -678,36 +710,6 @@
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMDNCT3JMejg4YmJTdEJBT09yWHZTYTFkdXMtNDBCRUlFWFROMUs0ekt5ZE1yX0wwSnB2d3M4SkxDa0YtWENXMHNCSjR6cUtINVM5UlhLakF3Mi16ZzJxbDI2djJZRS1aQ1I5OUhjSmxuOTR6UDhVN3ZVemM4M1oxdGJsak51ck5zSnp1dXp3UVp2dWNrTk9PSjd3cDF4VkpyM1BtdkdldUdpS1E1cm8wWkxzSVk0U3JoV2xVbWNXZWFtS2liVXBR?oc=5",
       "entity": "Cradle",
       "entkind": "competitor"
-    },
-    {
-      "date": "2026-10-01",
-      "type": "press",
-      "who": "Stef van Grieken",
-      "title": "Hansa Biopharma taps Cradle’s AI to design next-generation autoimmune therapeutics",
-      "source": "R&D World",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQanRQOG9TTHdSV2dSREpVUGt4aUVrWG55Z3BYeTJkLXg1aVZXRFJSNk9fckk2bU40eWRoQUEwbUxzVGtEd2dqaU45RnRiMnVaUG95MTl2RTZEbnFkWDZsLS1iQThldXNwYmF6Vm03clNTUHZkLTVLOG04Zi1ZOWgwRkZCVWVoTWpiQktFaDRqdkZIanNiYkVIeWJVaE92djZPLTk0WXJYV0QyNDBXemlPVXZ3?oc=5",
-      "entity": "Stef van Grieken",
-      "entkind": "person"
-    },
-    {
-      "date": "2026-09-30",
-      "type": "press",
-      "who": "Beam Therapeutics",
-      "title": "Beam Therapeutics sues base editing rival, claims former scientist stole secrets",
-      "source": "Fierce Biotech",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeXpPZkFDQkFNV0phZmFXdEZMVERKNjF1VmNJSzlFbElNZXVNSjhQN2otSTE2V3NxNmlWREREMndtNEs1dXRDcVN5eXA4THBvMlR2TjBCVDA5elQ2ZnFSRGp6Y0w1NkVLN1EzbmFZREwzajNCem80SDFHeDdMUmxOX0p5N3l0SFBzd1VyMnV3M2xWelcxenE2YWdOd0o1YmdqLTBlcWhqMzc0Zk5iNXZPbFZxY0d5Vmkw?oc=5",
-      "entity": "Beam Therapeutics",
-      "entkind": "competitor"
-    },
-    {
-      "date": "2026-09-29",
-      "type": "press",
-      "who": "Beam Therapeutics",
-      "title": "Beam Therapeutics sues Chinese biotech, VC-backed startup, alleging theft of intellectual property",
-      "source": "STAT",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQUhHVmo4RGhYaU9MbkxTcHpLZWpPejNESDVZMjFiQmItWURSRUM5aGt0ZzdIdE1LUVY1bDdmNnIzdG15U2tac1l2cXhWR1lLQl9zeFpkUUJfbnYwNjJhcU1MLXprMlJlOEM3MnFvRkNtWDR5TV9UX1VUcUZpMXN6SDJ1ZlZiZHV6QmVIT1FMVTBvOGtFbGc?oc=5",
-      "entity": "Beam Therapeutics",
-      "entkind": "competitor"
     }
   ],
   "research": [
@@ -800,14 +802,6 @@
       "type": "paper"
     },
     {
-      "title": "An extracellular contractile injection system for receptor-mediated protein delivery into plant cells",
-      "institution": "California Institute of Technology",
-      "source": "Nature Nanotechnology",
-      "date": "2026-11-18",
-      "url": "https://doi.org/10.1038/s41565-026-02323-w",
-      "type": "paper"
-    },
-    {
       "title": "CRISPR/Cas-Mediated Genome Editing: Advancing Plant Disease Resistance through Promoter Precision",
       "institution": "Hubei University of Technology",
       "source": "Theoretical and Natural Science",
@@ -838,21 +832,29 @@
       "date": "2026-11-09",
       "url": "https://doi.org/10.21203/rs.3.rs-11118113/v1",
       "type": "paper"
+    },
+    {
+      "title": "Mechanism-Guided Bioinformatic Analysis of Non-LTR Retrotransposon Insertions: From Molecular Archaeology to De Novo Experimental Systems",
+      "institution": "University of California, Berkeley",
+      "source": "Viruses",
+      "date": "2026-11-03",
+      "url": "https://doi.org/10.3390/v18111219",
+      "type": "paper"
     }
   ],
   "entity_news": {
     "Generate Biomedicines": [
       {
-        "date": "2026-10-01",
-        "title": "Roswell Park, Generate Biomedicines Launch Exclusive Clinical Trial of ‘Armored’ CAR T Therapy for Ovarian Cancer",
-        "source": "Roswell Park Comprehensive Cancer Center",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYU5aZmV6dnA0aG9xMzV4TWlmWVBYZ3RpV3k3SnhZYlR2cVNjeVFOUzhWc3l6dVBERnY3NDNXOGFObUEzcXZ4cktKR3lOQU10NjNXcFVLQ3ZJZVVJemczYXFzUnpyXzFuaTJyNnZZYU5FWmFiTWt5cTduTkowWmF2YWhxUzVRSXNydUhjQzRFajVnSUE2OXEwelFOZ0RpSWdYQml6YTNNSUlOTjBObEZsbFlIYzNQVThla056X21WVjJBUQ?oc=5"
-      },
-      {
         "date": "2026-10-14",
         "title": "Zealand Pharma, Generate strike AI obesity drug deal worth up to $1.2 billion",
         "source": "Reuters",
         "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRVBYYzREdlNzYWh1Q2IwR2cwcE8tc2F2VmRvWGRYalBLdFB5NlNHRkpFV01IcmM5M0RTMlhoQWdlU1JKUS1rdUJWOHhvVnlub2lWcHJjMUc3SDlwejBOM2NGUUQ4V19LaXRfT1B5U3N3X3NHVTUwSDdhSWZYLUp3dmk3ZXNLdEpISDNzcGVXNXQ2VWt0bFdfX25oQmZCUG9PZzJpQi1RMVNzWUdWRkxZOEtWamtmaGNreVhfNXUwc2EyaFdBZzdRQ2x1QQ?oc=5"
+      },
+      {
+        "date": "2026-10-01",
+        "title": "Roswell Park, Generate Biomedicines Launch Exclusive Clinical Trial of ‘Armored’ CAR T Therapy for Ovarian Cancer",
+        "source": "Roswell Park Comprehensive Cancer Center",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYU5aZmV6dnA0aG9xMzV4TWlmWVBYZ3RpV3k3SnhZYlR2cVNjeVFOUzhWc3l6dVBERnY3NDNXOGFObUEzcXZ4cktKR3lOQU10NjNXcFVLQ3ZJZVVJemczYXFzUnpyXzFuaTJyNnZZYU5FWmFiTWt5cTduTkowWmF2YWhxUzVRSXNydUhjQzRFajVnSUE2OXEwelFOZ0RpSWdYQml6YTNNSUlOTjBObEZsbFlIYzNQVThla056X21WVjJBUQ?oc=5"
       },
       {
         "date": "2026-10-13",
@@ -863,22 +865,48 @@
     ],
     "Cradle": [
       {
-        "date": "2026-11-19",
-        "title": "argenx expands use of Cradle's AI protein-design platform",
-        "source": "Dealroom",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeUQ0QjlseHhqQkw4ek5IRm9FeGtwNG45OFduQ0RaTzhtbnN6d05CYnE3b0pGN2pDSmk2ZUo0Wl9oOGhXclVsY1NYZVFCYU4zSkF0cXZaNGVWYU9sTDhqQmozaFRkVk04WEpGNFdCZmhGT0VEUUpFZEFoZVFaYmpkLXhCSWZKdkp3aUNxMnhMYnprdVl0b0E?oc=5"
-      },
-      {
         "date": "2026-11-04",
         "title": "UCB brings Cradle’s AI protein design platform into antibody discovery",
         "source": "The Pharma Letter",
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcU9XdlVqUjJ2MUZMVUtMNndVb2VFTEtsNDV5bVBvV3hFZzVIbFN0M2dSYVVZaWU4Y2N2T09CT3FzYlFGRWJZTWJsOUJ0VXZzZ0xoOC1wMkdoQ29Xb29OSHBsRlJPNzNBWVBWXzY5YzVsYWpvaGdSa094VXRneTgzek1FM3JaU2YyWURKSUt6dDRtXzdEX2NhOUMyUHZoZGhOTG5DUVdjRzBrRmdlSW5hWlBoVEo5UQ?oc=5"
       },
       {
+        "date": "2026-11-19",
+        "title": "argenx expands use of Cradle's AI protein-design platform",
+        "source": "Dealroom",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeUQ0QjlseHhqQkw4ek5IRm9FeGtwNG45OFduQ0RaTzhtbnN6d05CYnE3b0pGN2pDSmk2ZUo0Wl9oOGhXclVsY1NYZVFCYU4zSkF0cXZaNGVWYU9sTDhqQmozaFRkVk04WEpGNFdCZmhGT0VEUUpFZEFoZVFaYmpkLXhCSWZKdkp3aUNxMnhMYnprdVl0b0E?oc=5"
+      },
+      {
         "date": "2026-10-01",
         "title": "Hansa Biopharma Partners with Cradle to Advance AI-Driven Protein Design and Engineering",
         "source": "BioSpace",
         "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMDNCT3JMejg4YmJTdEJBT09yWHZTYTFkdXMtNDBCRUlFWFROMUs0ekt5ZE1yX0wwSnB2d3M4SkxDa0YtWENXMHNCSjR6cUtINVM5UlhLakF3Mi16ZzJxbDI2djJZRS1aQ1I5OUhjSmxuOTR6UDhVN3ZVemM4M1oxdGJsak51ck5zSnp1dXp3UVp2dWNrTk9PSjd3cDF4VkpyM1BtdkdldUdpS1E1cm8wWkxzSVk0U3JoV2xVbWNXZWFtS2liVXBR?oc=5"
+      }
+    ],
+    "Mandrake": [
+      {
+        "date": "2026-12-10",
+        "title": "Small enzymes, big ambitions: Mandrake Bio targets a breakthrough in crop gene editing",
+        "source": "AgFunderNews",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUGptT3Y5TkJTR1dVSHVwNlZWWnBfOFJYTnkwY1hRSW4zNWFHYS1tNHZoamo1eWtmTWZPQUhSR19SSGFuSjVqWmI1R0Z0b0xpNldmN2t6eXVRZDhjV0dObTlUcmFNd0JLQzk2YWFnU1JZT0xkNmZyaklpNEZjT0xoOXR3Rk9QOXZBSF83WEZNMUhPdTduZVR5RXB2YkFRR0FLdmcydVdvbFdieVk1TXc?oc=5"
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Mandrake Bio opens its genome datasets for AI-led gene editing",
+        "source": "BusinessLine",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbGJxWjR0NDZJbjFpYU5HWkFBdHZRREJ5Mm04ZDRiQllDTUtIZGJGaHA5eVVZbFY4bV8yRFpXNjBRSHo4WVBITVdscnpra2EtWjVyZzAzcjFwUWExQ2RRQzB2S3pPVGFzM096SURMZGM5YkJOa1BrV2lfWXJzdEstNUZrMXU4U1o1VjRwNEhPVmV5aE5oWU43UGVXTVNzNXFYclZjM0lFb2J0UkdlZTFQaGQ0QlpUQTFpTGZ6S2lra3NGMzFYak9iQzJFRDV5SE9BeGd1bXlfek3SAd8BQVVfeXFMUHRPcHlzYWs4Q0tmU2p3QkxpX3EyY093QmFjTEczMXdGRU94bk13cVhEbDN5RHBXR0N4cWVZcHk1V1ZPWFZ1WDhrNjkwME03UWxiY0dNa2ZDeVNwamlVWEdUX0pMekg0R3ptMkliYzB4YnBGT1Z6N2xnMF92REZuUUpKSjJlVjdFMUVxdkd6VE5zOFdJbHFncjFKazJaLXNpUmFSS3ViYnNFaUtHNkZzd3h5QllKNjB2ZFVvWjAxOWZteG1nVzJlVTRENVZQVkduS0dJbnZWSHB6OEVTNDVwNA?oc=5"
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Mandrake Bio Opens TerraBase Protein Data for AI Research",
+        "source": "Voice of Healthcare",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTnZ4bWdMSTR0MkRUVi1wLXphS0ppaDRmNmtCZ3NkdDVHR244NlZQZDJQM3RjczktUHNjcC0ta0ZTa0EzQ29iZFJqQ2hKUFV0STA4cHFlRURra2kyM2EzY2F6V2J2dGJTWWUyN2RWZ1pjaVZJU2M5RG1LMVIzb0IwNC1VMnFSM3l5LUYyeHpiaHF2V25hbWVSREx2YUk?oc=5"
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Mandrake Bio Open-Sources Protein Catalogues for AI-Driven Gene Editing",
+        "source": "NUFFOODS Spectrum",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeFFUQjBuZnJ0Q2FGcVptb2ZKdFJIR3c0Rzg4RmY0Yktqbjc2RHoxam9NUlR3TjY2aHl4Y1hrTm1hakVQU2xTOXlFMUlGV3ZzWFVlaUNiRmp6RFlyS2dNV1NHLVQ4UHp6TVZxdVJZMXRRQWFQZHdWRGxZd1hTelA2cnZaT3ZNQlpmMHo5MWdlekY4enFSM2lyT0JMVmJTWk9UbFFxUzRBMHJvZjRyWkZaa1ZQeDBjcDdJdHc?oc=5"
       }
     ],
     "Prime Medicine": [
@@ -895,25 +923,19 @@
         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTld4UnotQzJ3LTZsZjh4ZGtLMGxYam9jUG9pTzZmREdscnJaYm15U3g5WUdoUzI4bmFmc0VOY1pNTjlwb1ZjVGh4dmRIX3pnU243MGgxY2YtaUsxMGM4VzdNYlhYTU44cEt1M2VUVjI0UzV5R2lscEdRZnFhQkhPTERSSHhELTY3eGlnMGhoTHFfN21wZ0lRbTFB?oc=5"
       },
       {
+        "date": "2026-12-10",
+        "title": "Form 4 Prime Medicine Inc: Svetlana Ni Makhni (CFO) For: 8 December",
+        "source": "Investing.com Canada",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWkxjeXBfNlNFVzUxYXFyS1V0dUU5TkRCRloxUlpQdm55Qmpfbmk0Y1hmaV9HRTJtNVlqWGZWdkxMdU94RmU3bnZ3STd3bS1iZEFQclEySE1oWXVLR3RLdWFaZjh2T1lvUTJXRW1wT1hIckdMWHc4SVo1bTdXT05ZTTRZVmlJRHBKZkxsQnJhWFRmZGZ3MTZZU1JXcUJvaXZNSk5ndkdtYmc4c1JUM1B6U0g3c1dzMDVUSGJwUDlyNF92Zw?oc=5"
+      },
+      {
         "date": "2026-10-12",
         "title": "Prime Medicine Stock Rallies Nearly 26% in a Month: Here's Why",
         "source": "TradingView",
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQUtCVEJyMEtyTVp3aDdJUlRGQ2NDU3F0VlNYTFNsWUdfbTU1a1VBaENHUmRvQWp5NlJmZlRMTmZhVXlYNjRrX3EyZXNyUFRwQmo5d1lnYkY1WlMteDBYdW1PMm5KMGFqOW9HZXQzMG90OVJOb0hWcDZ4bjRDTzJLSkprd3FYdG5NZG5QMjJOOHlqczVpalZmeVhqRThFa0ItMk1JTGEtazlZX3lfVEtZM2hxOFhqQQ?oc=5"
-      },
-      {
-        "date": "2026-12-09",
-        "title": "Prime Medicine (NASDAQ:PRME) Stock Price Up 7.7% - Should You Buy?",
-        "source": "MarketBeat",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQ2ZFbnJSMmk2Um43M25MYUE1ZDV5dXJ1UFZrZXpPemxTT1l6OUl2dDg2cGNjRDU5U2pwU3V0bUpkNS1aS3pLQ2paSWVHaDdtdmp2NWQwc1Z4bmJUMVE1M042aUVsVTl6ci1YMk42b2tsRGJBbTduTVJaMDhOaXpDSFk4dkRjWU5oeEJubVc5Z0NhWmZvck5vZnZpaU5PRFBHdDROYTVsQnFKeU5FaTVienVSRld1bm15cXJv?oc=5"
       }
     ],
     "Beam Therapeutics": [
-      {
-        "date": "2026-12-08",
-        "title": "Beam Therapeutics Inc. (BEAM) Stock Price, News, Quote & History",
-        "source": "Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KREhaWG92dWt3NGxaa0U1MUZPeG1CZjVXTWl3cGFRQmE4dE1NVVZ0V2JCdlBBX2EzbGt4S2tkak9sQWsyZGl5N1pGb0tmTjVQMVE?oc=5"
-      },
       {
         "date": "2026-09-30",
         "title": "Beam Therapeutics sues base editing rival, claims former scientist stole secrets",
@@ -921,42 +943,48 @@
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeXpPZkFDQkFNV0phZmFXdEZMVERKNjF1VmNJSzlFbElNZXVNSjhQN2otSTE2V3NxNmlWREREMndtNEs1dXRDcVN5eXA4THBvMlR2TjBCVDA5elQ2ZnFSRGp6Y0w1NkVLN1EzbmFZREwzajNCem80SDFHeDdMUmxOX0p5N3l0SFBzd1VyMnV3M2xWelcxenE2YWdOd0o1YmdqLTBlcWhqMzc0Zk5iNXZPbFZxY0d5Vmkw?oc=5"
       },
       {
+        "date": "2026-12-10",
+        "title": "Cathie Wood’s ARK Invest Doubles Down On XE, BEAM, CRSP, KTOS Stocks — Offloads AMD, NVDA, PLTR, SHOP",
+        "source": "TradingView",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQYVdYOXAzQW9jVXo0T3R1bGVsd2M2QXhyT043VUIzTTlwNGNLR0RpYzRwdExkYVNHRExiVXJBdDkzNExXdDRybjZiMEJLTXA2a3RZVG5wMXdURmxDX2t0TGNVTENXNVM0b3lvREFZY0Qyb2ZHS1hRMkVQV0pkdEVkMHZodDRmejBKX25ReERZRkRaMDdONnZoVVhGbk1HeUFmNWZtaVQ0OHFVU0pzZXlUdV9jdTQ2U0J4V0pRbjhBMjZVazR4cGNVby1IUzdNWHphWjZkTnRfbmRRWnpmZTQ1a1NvQjZTd1F4N3c?oc=5"
+      },
+      {
+        "date": "2026-11-25",
+        "title": "Beam Therapeutics (BEAM) Could Be 84% Undervalued After Regulatory Timelines Sharpened",
+        "source": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWUZiZWIzSXNFSGwwZ0VtaEZrLUJhLTlLUVdvcWJPeHlOUEFMVzVkMjN2dDhJWFBPOXg2VU4yX1BxWGhyUHF6bGwxOWVhbnJTaklFZ0JLaWd6Y2U5d1Z6d0swaUZfSXM4NWFSaXNGd2NLQTRoeDFxUUotY3lodjVjNUN5b01LcDBSMFRWNzJGVVc4N0c2Ulc0?oc=5"
+      },
+      {
         "date": "2026-09-29",
         "title": "Beam Therapeutics sues Chinese biotech, VC-backed startup, alleging theft of intellectual property",
         "source": "STAT",
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQUhHVmo4RGhYaU9MbkxTcHpLZWpPejNESDVZMjFiQmItWURSRUM5aGt0ZzdIdE1LUVY1bDdmNnIzdG15U2tac1l2cXhWR1lLQl9zeFpkUUJfbnYwNjJhcU1MLXprMlJlOEM3MnFvRkNtWDR5TV9UX1VUcUZpMXN6SDJ1ZlZiZHV6QmVIT1FMVTBvOGtFbGc?oc=5"
-      },
-      {
-        "date": "2026-11-12",
-        "title": "Beam Therapeutics - Market Selling Promising Data Readouts Doesn't Add Up (NASDAQ:BEAM)",
-        "source": "Seeking Alpha",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcG1GWktQYWUxYTZ1VnBhT0RuOERRSnRRb0puQVZzQzZ0VExISURkUWxWZk5IcFprZzRRaG4zZUtiRjFkUFdzMUUwSXJxRnZNUzg2SlI5eXh2d3dDRGN1SUNxNGJCVHNRNndGakFnMlVHdGZBV3hreC1mME0wQ3RfZTZkVHIxUXhfYThBWm1ZNU1oS01zZDNkU0NiYTJGT2QwYTR5RXZwME5rMjFnTlR4dA?oc=5"
       }
     ],
     "Intellia": [
       {
-        "date": "2026-12-09",
-        "title": "Intellia Therapeutics: A Strong Drug, Already Priced For Its Launch (NASDAQ:NTLA)",
-        "source": "Seeking Alpha",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZmM5OThxZ2hFSGwyLW5pWHM2bmYxRER1Qmc2SEdxb3hwbjlEeWZIR0s3VlZ3RnB1Szc0WlNxNUM0c2hEaWs3TjFILURobzBFdEtsY2swRkhyaVh3aXF4QWtsR0FZSlV2SEhMc2FLaDZVLUJNY1hPNlZmY3VkbU15a3lYMzUzdnNGRTlUa1ZLNVRSd3hSTVNiQnNGdmlxTDNXYjBkOFJoMnpRZw?oc=5"
+        "date": "2026-11-17",
+        "title": "Intellia Therapeutics (NTLA), Why Is It Back In The Spotlight?",
+        "source": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQajJRaGR5R1FsVWdDdU1sNEdJX1RBU2pJUUZya3k2ZWFNV0FFWGlEUUVOQmxkN0VDX0g4b3FXUUs0WG9xVWpLV3BOcU01bVhwLUxrTFlkNkx3WHZUcXhXUE5ycUt2NnZQUVhzZGVIMDZ4MjVHcENkbTJaTTNmR3M4Y3FiZTZLWkppVjdkeDdKRXVBYlVjVW4xRy1zVTI?oc=5"
       },
       {
-        "date": "2026-12-09",
-        "title": "Intellia Therapeutics, Inc. (NTLA) Options Chain - Yahoo Finance",
-        "source": "Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdXZnTGJ4SzhadnM2dm1aTi1kdmt5b1Jscm1rYlpfSlUtRm54TzRFR0VGLVNMNDhUdGdvZDd1dFZwb01uTXoyQk1nOXJXMkljbExEbmsxRmdjNmpQamcwX1l4dy1QeWpNcW9BbHlVQS10OUR5TnV5eFpiYzMxR21pS1Nfb19QWWNkT2NNVER1MWlIZw?oc=5"
+        "date": "2026-12-07",
+        "title": "Intellia Therapeutics: Quantifying The Upside Of Its Commercial Inflection Point",
+        "source": "Seeking Alpha",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYlJHZWVMZGQ0RjMwY0NSQzFDNWpGXzFRMDJBa1lNMjU0ay12SWlnMjY0U0JNVDVZbDM5elhncFVyNGVRSzF3N1RYZ3ZocGg5LWREc29IelB5UWVBLTZEcWhlNzBESVpXNmNrTXNUQXdBa3NkdnE0NmxXaURVY2xuRS1xN2M5a0stdV9BZXhyZkxtTUE3enBKWG4yNjRKQ2hIaWcya1hKeUNUdjVZTVdwWDhMSHZMelBsZ3dTNg?oc=5"
+      },
+      {
+        "date": "2026-12-10",
+        "title": "Intellia Therapeutics Stock Short Interest Falls to 38.45%",
+        "source": "Quiver Quantitative",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON3p5S2x1MWpxVFZwS0VBQjV2aWhyWU9Ea0ZJUGRLY3YyNDhjdktxMktaeUVFQnRTd1pRUFJYbnVBR2diUk1EZXRvcjVFYU5DQUV3WmFFekNxWWRreGxtMjlrd0lwUVVvcHZDRmx4UUE2MlRWZzFwSFR1eG53SE9IRVpXVWxJdml4eWhqa2JpaUs4NXNfZTRhZg?oc=5"
       },
       {
         "date": "2026-12-04",
         "title": "Intellia Therapeutics Reports Inducement Grants Under Nasdaq Listing Rule 5635(C)(4)",
         "source": "TradingView",
         "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcEYxM0lqSkl0d2VJOXRkMmg0Yi1pM2ZZbENvbk1kN1pBbHV5MDl5WWg3dGJyclR6TDdBUDlQdEtKUVB4SWZXRk9Dbl9seF9UM0tXdlBEREZSZFpqZTdVXzI2V2lITFNDQXFXN0wyenAzTnpzdUpHOGh1TUE1WG9MeWswWnluemFBMXg4STFJMGFmbGpOZVdDY0NoRDJvTU83NThjUUNNc2U2dGxYNXg5bGxDaWFpeFViU29rM3VBdFJLQkRwLXBvUTA4STFaY3VfYllLZERZWUZjakJWdXkzRmRKZDBwQTg?oc=5"
-      },
-      {
-        "date": "2026-12-05",
-        "title": "Intellia Therapeutics Inc. Stock Grades | NTLA",
-        "source": "Barron's",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5dzN6RHJRdnVLY25wbUs5U0JvTkxvVnZLdEJrNWFsUEtyMTMzTFYyS3BkTnZkMEhneGhpN04tZTRIU0hrbDJFU1NmVThpXzhISUU1OVRiREdBYWxNLTRRZ21VSTJkQnZwVEZXOA?oc=5"
       }
     ],
     "Jennifer Doudna": [
@@ -967,16 +995,16 @@
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVzViTWZjV3lvZzY2VGh6by1ndWNCVmZHcHNGMjAzUmVWRjRER1prX1ExcjI5Q1V0N3V6YUNvRHVmb3dOOVFxaWVQSkZDOFZVM3RwMEdBNzJNSkEzOURxekhtUEltZzNUZ2VxZ0JJQ3ZnTUtNM01YU0NISFZRNEk0ZFpwSWhiZ3kza1VQRW80cUdiUQ?oc=5"
       },
       {
-        "date": "2026-10-26",
-        "title": "JENNIFER DOUDNA",
-        "source": "NobelPrize.org",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQY1hIcFBvdDczS3YzR3g5YzA5cG9zWjYyOEdfOHg2RmtFWEJUQUt6VENjYWZCV1d5MFZITWZqRWlBREEwQlFySmxYTEJ1ZUxNRVdKeUQxR0ZORXA2SmJhbFE5RFYtbUVRSzRZMDlHYUV3em13VUNPOElrd1dhdjNOTm45dw?oc=5"
-      },
-      {
         "date": "2026-11-24",
         "title": "Caribou Biosciences, Berkeley biotech company co-founded by Jennifer Doudna, is closing",
         "source": "Berkeleyside",
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMzRNUjhiVW1acTNOTjVqMWtKOWkydlpfeEJzMGtvSjhiZV9CS1EtNlVIcWpFU2R5UGVnb19HZjYwNjJDdF9lTHZJTmFSbzA5RjBnbzRQUkVTTERhRE1FWmxfNE1HaEpXbGZIQkNZY3lvVjRlV3lrVHg4dTZqa3Fkc3FEbVFPT2ZvYk1wUG9yeE9LLWFGUGhlUWlVSzEzU1RpdExEMl9jcXBaUHY1TWxCVUNWMnh0ajBsYXk1b0UxVVdjTU0?oc=5"
+      },
+      {
+        "date": "2026-10-26",
+        "title": "JENNIFER DOUDNA",
+        "source": "NobelPrize.org",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQY1hIcFBvdDczS3YzR3g5YzA5cG9zWjYyOEdfOHg2RmtFWEJUQUt6VENjYWZCV1d5MFZITWZqRWlBREEwQlFySmxYTEJ1ZUxNRVdKeUQxR0ZORXA2SmJhbFE5RFYtbUVRSzRZMDlHYUV3em13VUNPOElrd1dhdjNOTm45dw?oc=5"
       },
       {
         "date": "2026-12-01",
@@ -1027,16 +1055,16 @@
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObUNUcEJibFJFN1lUZ3dNYWF1dlVMQmVHU3lTVG92MXNjQXhLZ0JkZE1FeEV3dG1JM1h6VXl2Z3ViVHpFSktsdnBQM2k5M1BqNWNrYlkxeXBhYWtxQm12ZzBmaXF4elVfRzItc3FQTHBlM0dVaF9qWXlhaEw0Mm82dmxzVjcyVEJaZGtlVl95TjJ6bUJNaHVQN2VuYUd1WDZlZG9jY1FzVjhFQQ?oc=5"
       },
       {
-        "date": "2026-12-03",
-        "title": "Alphabet director Frances Arnold sells $23,916 in stock",
-        "source": "Investing.com",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcjZrb3JVeGxya1RwV2dBck1MU1ZfQkl5WkdQY0dLSGJzUmo0Mnp3QW41V01wTFdFcjZlQ2FjcFJ4UVVoWGFrakFESm5MOEI1QUgzSnh4YkxfMndfVDY4aVhVOS1FVHlXYlFFa25hdXY5SkFOSUE0T01lajhrVUIzckcydGVNTDZLYWh4NkNlVnVDVWdLMVZiQnMwWFBjREhMR01vRmluT00tbDZfTVI5Y3NvZWNZNHppUmc?oc=5"
-      },
-      {
         "date": "2026-11-04",
         "title": "Princeton to honor Nobel laureates Frances Arnold ’79 and Mary Brunkow GS ’91 at Alumni Day 2027",
         "source": "The Daily Princetonian",
         "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZFhXOURXb1g0Z1JyQjZ1d05IRy05enJNeVE2NDJMWmNrTTNsTEF1MkZnc3dTS21jRVNGdG96SVFvUC1kcV9Gay05Y24tN09IV3QzeU43U1JKeXlQdF9NaV9sSGxJT1pBcWNxd2V5V2VrbXhoT2Vmb3RRTzVBeWFSZkNkU1hoOWpPWjFNUUhYcktKMFJaa0hhOGdYaU5QS3FnMllsUzlXZDF1UXhPSHVBeHFXbXFNclpLN2ZTT2J0OUI3dGh1RjdfSzNBa0t6YjV5TmhBNUlGVTg?oc=5"
+      },
+      {
+        "date": "2026-09-23",
+        "title": "Utilizing Enzymes to Help Treat Tuberculosis",
+        "source": "Caltech",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRjAxSXlkSngxLUZtWG9wanBIUXpHTy1Sak5nN1F3SWRYQXg3RzB1dmZFS1FvTkU2MWU2MGZoWkNuUTZtZ0x3OTR4MG9HaFVFakY5RG5abGFqUjBGclc4R2ZqQUxWTUQ1bWp3WDJXOEMxR1dEeFlWajk4SzlNV0d4N3BGMVN1UQ?oc=5"
       }
     ],
     "Fyodor Urnov": [
@@ -1062,6 +1090,12 @@
       }
     ],
     "Nathan Benaich": [
+      {
+        "date": "2026-12-10",
+        "title": "Introducing Black Forest Labs Robotics",
+        "source": "Air Street Press",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yQWViaFRDU0E0clM0OEY2WGZ1TEdidW14VzVJaUhCZUhMejZhcHhwVm0wdWVwek5mOVVTLUVRaVVST1ZYc0cwMVdLQmxkRk9NMXdYVTNYYlRPcnJMaW9lR2NQRVBlV2pVSXMzWGI5UQ?oc=5"
+      },
       {
         "date": "2026-10-08",
         "title": "The State of AI Report 2026",
