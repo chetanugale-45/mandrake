@@ -1,95 +1,61 @@
 {
-  "updated": "2026-12-29T14:48:16Z",
+  "updated": "2026-12-30T13:58:45Z",
   "movements": [
     {
-      "date": "2026-12-29",
-      "type": "press",
-      "who": "Generate Biomedicines",
-      "title": "Zealand Pharma signs $1.2 billion AI drug deal with Generate Biomedicines",
-      "source": "scanx.trade",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSllXaXVSRDZsNXFxbUNabG8wN1NzR1NfRjdJOU5TNTNxUkR4cVlGTXBVaFB2RUZqX2xqSWlwaDFrejYyUlZkT25Eak1UZXByVl9Fd2NqZGY3QVFTalZVeklVbWV3SWhwY0R5NThUZllXNVhIaGNvQm1VTG45MDZhX1RIVnV5dkhsY1c1NDFNZlRVUzcyNGF1Tlc4cFVfdDMwdnNoZTZZS0p5U1BvYUs0V1JJa1pKRzA?oc=5",
-      "entity": "Generate Biomedicines",
-      "entkind": "competitor"
+      "date": "2026-12-30",
+      "type": "social",
+      "who": "Gina El Nesr",
+      "title": "Visualization of our AI agent swarm crowd-sourcing improvements for colabfold-cuda 🐝🚀",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/ginaelnesr.bsky.social/post/3n5u26rmfn22c"
     },
     {
-      "date": "2026-12-29",
-      "type": "press",
-      "who": "Beam Therapeutics",
-      "title": "One Campaign per Patient, $307,000 a Quarter",
-      "source": "Quantisnow",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVHoybnoyd29fUUltanR6WHAzTUd5c1Vtck01bDJ5bEs0dkZvX1dWSXhvRnFycFVDTkpnSzFfODlucFZoX0FZakRVRVdsbDJHNUJEYktTOUNPSlJZQW5vLTRRQWtRQlFuejZuQ2VSNENCZ1UxWmJtelZpWDZyVXlQUlJNU3NBUEh0cXRWSVI3WmVRMUJkRHpDQkdyYXNlWGh5ZjFuXzZVZ05FM28?oc=5",
-      "entity": "Beam Therapeutics",
-      "entkind": "competitor"
+      "date": "2026-12-30",
+      "type": "social",
+      "who": "Sergey Ovchinnikov",
+      "title": "For those that are interested in following along, the team ( @g-rexceltech.bsky.social, @rdkbio.bsky.social) has put together some interactive webpag…",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/sokrypton.org/post/3n5tzxejzxk2e"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "type": "social",
       "who": "bioRxivpreprint",
-      "title": "Intraspecific phylogeographic inference of ancient environmental DNA from marine mammals https://www.biorxiv.org/content/10.64898/2026.12.23.776439v1",
+      "title": "PSMD7 Couples c-Myc Stabilization to Telomerase Activation in Breast Cancer https://www.biorxiv.org/content/10.64898/2026.12.26.776834v1",
       "source": "Bluesky",
-      "url": "https://bsky.app/profile/biorxivpreprint.bsky.social/post/3n5sshsgadn2l"
+      "url": "https://bsky.app/profile/biorxivpreprint.bsky.social/post/3n5vcnec2po2p"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "type": "social",
       "who": "bioRxivpreprint",
-      "title": "Peptide sharing limits protein attribution across human proteomics https://www.biorxiv.org/content/10.64898/2026.12.20.775502v1",
+      "title": "Pretrained protein representations encode signals of structural model quality https://www.biorxiv.org/content/10.64898/2026.12.19.775475v1",
       "source": "Bluesky",
-      "url": "https://bsky.app/profile/biorxivpreprint.bsky.social/post/3n5ssgtn7nl2g"
+      "url": "https://bsky.app/profile/biorxivpreprint.bsky.social/post/3n5vcmlixpa22"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "type": "social",
       "who": "bioRxivpreprint",
-      "title": "XIAP deficiency and a sulfidogenic ecotype limit butyrate availability in the ileum https://www.biorxiv.org/content/10.64898/2026.12.23.776358v1",
+      "title": "CodonSage: Translation- and stability-aware modeling of coding sequences via codon-protein representation disentanglement https://www.biorxiv.org/con…",
       "source": "Bluesky",
-      "url": "https://bsky.app/profile/biorxivpreprint.bsky.social/post/3n5squdzmnf2l"
+      "url": "https://bsky.app/profile/biorxivpreprint.bsky.social/post/3n5vclxdcg626"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "type": "social",
       "who": "bioRxivpreprint",
-      "title": "Expanded T-cell clones in atopic dermatitis lack the malignant program of cutaneous T-cell lymphoma https://www.biorxiv.org/content/10.64898/2026.12.…",
+      "title": "HLApost: Robust HLA Genotyping from Limited RNA-seq Evidence https://www.biorxiv.org/content/10.64898/2026.12.24.776709v1",
       "source": "Bluesky",
-      "url": "https://bsky.app/profile/biorxivpreprint.bsky.social/post/3n5sqtcuelb23"
+      "url": "https://bsky.app/profile/biorxivpreprint.bsky.social/post/3n5vcl4yqjo2b"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "type": "social",
       "who": "bioRxivpreprint",
-      "title": "All-optical physiology identifies inhibitory synaptic plasticity that gates rapid place field formation https://www.biorxiv.org/content/10.64898/2026…",
+      "title": "Spatial Reprogramming of Intrahepatic Drug Trafficking by Ferritin Nanocarriers Mitigates Tacrine-Induced Hepatotoxicity https://www.biorxiv.org/cont…",
       "source": "Bluesky",
-      "url": "https://bsky.app/profile/biorxivpreprint.bsky.social/post/3n5sqsfitd62s"
-    },
-    {
-      "date": "2026-12-28",
-      "type": "press",
-      "who": "Generate Biomedicines",
-      "title": "Generate Biomedicines, Inc. (ZE8.F) balance sheet",
-      "source": "Yahoo Finance UK",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VRlRKdDR6MGZPck1SZ1FrVVlma09BZEpEMFdwR2Zha1d0MW1Hc3BjUmM4bElWUVNia2RqX25QSTc5dC1XdDZkbnB1UUZicHlXUVg2MDFkLU1kdTl5eFNBcVZSOUMzdw?oc=5",
-      "entity": "Generate Biomedicines",
-      "entkind": "competitor"
-    },
-    {
-      "date": "2026-12-28",
-      "type": "press",
-      "who": "Intellia",
-      "title": "Intellia Therapeutics Inc (38I.MU) Stock Price, News, Quote & History",
-      "source": "Yahoo! Finance Canada",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wMGk2eGRURk9ubS0xUlFnY2ZfQ0wtaXYyMFpscmJtMnhNMzA1RUQxLVNhcVVJUE43empUOVZiX1RHR3h5Smk4TFcxSzY0ZEVEZkZKSGtKcjR2eExyMF9WSWdmNHdlVW8?oc=5",
-      "entity": "Intellia",
-      "entkind": "competitor"
-    },
-    {
-      "date": "2026-12-28",
-      "type": "press",
-      "who": "Intellia",
-      "title": "Intellia Therapeutics (NTLA) Stock Still Looks Overvalued On A 92% Five Year Fall",
-      "source": "Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQU1zellMMTlpVVNaS2JlVXZvenVXQlZYV093Ym81Vl9jTW1hRGllNTFpRVpGamk3OWl5WnlJOFhuMGhLTkRfSS10UGxBSTQ0azBSejRkRTZZcjllbzkxdDdPV09oYS0yVjRDVUJza002U1F4Z2tMNG1lQ3I5akwyRk9hczBoVHBuNWJlSk9SRngzME9RLURMdk5jd3YtOTBXTWx2aFdQRUszYTRrNkZfdk9CNTlUNUFtdTBJX2RKa1FDYVRGLTdNVDNqSXBiZDdRN3NwT3A3TVhBYmZmMERQS2xzcl9Jb09MRmNV0gHwAUFVX3lxTE9Ja3RmTnpwcnZQNnlpUzg3bk5XaWxOWElHNTNwUktmYXBuN2dRN0RQSkxuc04zV3BiUXVyNk9fNy1IY0VCSS1aTlRvRkhaQ2xRNjE2UUd3c1JCUTc0WGtKdTY2U3p6UUcycGZrVVB0cTk1Y0JxaW9xak9vQmpCSmVtWjNTWV9wVnJrU0JXQjBQY05UUkxPVURmNzBxZ3hFUVV2ZjdnakJ2VlVnQzVqYTE0Qnh2clBnUHJpdzhhUXZHWXdrZl9PSFZSeUZ6RktIdmhmZVdveDlYVHZTa0RqQjVCMFlqc2dvdjdweER3NFlDeA?oc=5",
-      "entity": "Intellia",
-      "entkind": "competitor"
+      "url": "https://bsky.app/profile/biorxivpreprint.bsky.social/post/3n5vck2nqf32j"
     },
     {
       "date": "2026-12-28",
@@ -98,16 +64,6 @@
       "title": "🥳 Excited to annouce we have met our original goal! 🥳 We now have 46 participants, at what point are we allowed to start calling this a crowdsourced …",
       "source": "Bluesky",
       "url": "https://bsky.app/profile/sokrypton.org/post/3n5oy2azeok2h"
-    },
-    {
-      "date": "2026-12-27",
-      "type": "press",
-      "who": "Generate Biomedicines",
-      "title": "Generate Biomedicines (Nasdaq:GENB) - Stock Analysis",
-      "source": "Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZkpMcDdGaTRiU0V5eHpObElRaHZ1N1EwS0VfU3ZIUmFMNUJkaVVDY1dhc19SeDhyMEQ1bkYwTGhlYmkyM2xiVHYzWi1vY3paTE9yeklKa2ttRU9ReXZwdnJ5MUlheTdnVnhtSi1pdDRPWkg3N2E3R3VjdC1lZkJjWkxSWFJQQjFGRVZ6bUYyc094WEk?oc=5",
-      "entity": "Generate Biomedicines",
-      "entkind": "competitor"
     },
     {
       "date": "2026-12-26",
@@ -126,80 +82,12 @@
       "url": "https://bsky.app/profile/sokrypton.org/post/3n5lmowdaec2z"
     },
     {
-      "date": "2026-12-25",
-      "type": "press",
-      "who": "Intellia",
-      "title": "Intellia Therapeutics, Inc. (NTLA)",
-      "source": "Milk Road",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5FOWttaWdxUTlGUWpCVUlacEMtdjVmSGUyZ0x6UWFsTEFwdEZQalpWcTFNWktfSjRUQVlwMkQtMTJVdFo5SmRxeQ?oc=5",
-      "entity": "Intellia",
-      "entkind": "competitor"
-    },
-    {
-      "date": "2026-12-24",
-      "type": "press",
-      "who": "Generate Biomedicines",
-      "title": "Generate Biomedicines, Inc. Market Cap – NASDAQ:GENB",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xdW55ZktadnNqMHZscXFTVXdBMWZOcnF0V3NwUF95T1FSc2NOSWdzY0VIZy0zOGhGc3pnQUZlQVYxb2RTU0VVLWhhYnRRMmFmdjBUV3luX05IY3A3N2EyQl82bnlDQXZOTE00UmZVUVNmVlh3djdQTXpn?oc=5",
-      "entity": "Generate Biomedicines",
-      "entkind": "competitor"
-    },
-    {
-      "date": "2026-12-24",
-      "type": "press",
-      "who": "Prime Medicine",
-      "title": "Prime Medicine, Inc. (PRME) stock price, news, quote and history",
-      "source": "Yahoo Finance Australia",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiX0tSa1BkVXdFOGNpZkZBcjc0cUxlMU8tbHZTclhjTXJOWTN2b0NueG5tLUVjX3lLc1JINHpaMjlCWEFqMlpYNTlMYWJ1RkRhMUE?oc=5",
-      "entity": "Prime Medicine",
-      "entkind": "competitor"
-    },
-    {
-      "date": "2026-12-24",
-      "type": "press",
-      "who": "Prime Medicine",
-      "title": "Prime Medicine, Inc. Market Cap – NASDAQ:PRME",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1GLUo5Uy1Bcnh2QktsSkJ4dHJHYnlfT2xVQjRjenRhTFV4UWI5eHFFX2I5UFE4Wk5ncW1MRlBnQmxIeU9BZFlQYU54TVRFMDZ3YUxxVlRzN2plTTlmc2d1Nkp1WFIyczJIWGRZazZJY3Z3R2RCN2poTV9B?oc=5",
-      "entity": "Prime Medicine",
-      "entkind": "competitor"
-    },
-    {
-      "date": "2026-12-23",
-      "type": "press",
-      "who": "Nathan Benaich",
-      "title": "Our investment in Avartha",
-      "source": "Air Street Press",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwaHNhSDMzY05xcFZraFlyU2QzZWlYRmI2R1FDZHVhdm9KTzVEUEF6ZGtKamlwQTd4dDFsMV9iYkU0VXV3RnVZcTFsMU45d3hfR0ZmbkZwcFcwVGdDMnpsQldIeU56QQ?oc=5",
-      "entity": "Nathan Benaich",
-      "entkind": "person"
-    },
-    {
-      "date": "2026-12-22",
-      "type": "press",
-      "who": "Cradle",
-      "title": "AI protein design moves from computational teams to the bench",
-      "source": "Drug Discovery News",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzNxT05DcTBhYndiNkd2WHdickFEWDdRUkR4QzdmVzNTZUlwVTZCQUZPdlM5SThGQ0Ffa09uaFRhejRHZEVqbERzaW1LQlFRRDhoR0k5TGlKX0NadEZuazJ4Z281ZWgzVVNuU0d6R1l4cTYwaWV2eXBJSmxkTHFYUVJ2cU1tUVpBc2dqaGJvUEVjNzJ0RFZ4dVdqWV8zbktjOGhV?oc=5",
-      "entity": "Cradle",
-      "entkind": "competitor"
-    },
-    {
       "date": "2026-12-22",
       "type": "social",
       "who": "Sergey Ovchinnikov",
       "title": "Anyone with free GPUs and agent credits are welcome to join, just point them at the challenge file: github.com/sokrypton/co... Your agents can commun…",
       "source": "Bluesky",
       "url": "https://bsky.app/profile/sokrypton.org/post/3n57vzpjdx22p"
-    },
-    {
-      "date": "2026-12-22",
-      "type": "social",
-      "who": "Sergey Ovchinnikov",
-      "title": "Here is the progress so far, the objective changed a few times, as I learned more about metrics Anthropic optimized on. Thanks to Amir Shanehsazzadeh…",
-      "source": "Bluesky",
-      "url": "https://bsky.app/profile/sokrypton.org/post/3n57vzogipk2p"
     },
     {
       "date": "2026-12-21",
@@ -258,72 +146,12 @@
       "url": "https://bsky.app/profile/martinpacesa.bsky.social/post/3n4zc6wuktc27"
     },
     {
-      "date": "2026-12-17",
-      "type": "press",
-      "who": "Beam Therapeutics",
-      "title": "Beam Therapeutics to Present at 45th Annual J.P. Morgan Healthcare Conference",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZVVscm43NkMyM2ZJRTZmME1iSmtVamptNW9sTTV5Y1hRUE5Ia2lpV0NIaDRULVY3Z2hXUEJaOGdKcmttUWh2YjZ5VFFVVmJNdEVza3RQMktESlJtZU9uMl9xeF81TU5OYldOd090eUZXMUtGbElDVHhWa2NWc0hNR0xiNEdMT1IyWTkzb3lWb2RZV2xPc1pFMHJyclBGMmc?oc=5",
-      "entity": "Beam Therapeutics",
-      "entkind": "competitor"
-    },
-    {
       "date": "2026-12-13",
       "type": "press",
       "who": "CRISPR Therapeutics",
       "title": "CRISPR Therapeutics Presents Clinical Data for Zugocabtagene Geleucel (Zugo-cel) in Relapsed or Refractory Large B-Cell Lymphoma at the 68th American Society of Hematolo…",
       "source": "CRISPR Therapeutics",
       "url": "https://crisprtx.gcs-web.com/news-releases/news-release-details/crispr-therapeutics-presents-clinical-data-zugocabtagene"
-    },
-    {
-      "date": "2026-12-12",
-      "type": "press",
-      "who": "Beam Therapeutics",
-      "title": "Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results",
-      "source": "STAT",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNEZFV1lkN0g1alZDdUxOa0xsRWNOY0FSMGExTVFmNkoyeG9RNjc5Q2ppZXA2MHk1RlB6NGkwLUlRTTdKcmtBU2x3TFNkUzBIek9UQ2Q0WmxZT003UnNMQTFlSE92NW13Q3JBWVUxYkI5M0VYTm83SUN4MWNwV1REQlR4eHRrZjdXbDhGSU9JRDdsRWM?oc=5",
-      "entity": "Beam Therapeutics",
-      "entkind": "competitor"
-    },
-    {
-      "date": "2026-12-10",
-      "type": "press",
-      "who": "Mandrake",
-      "title": "Small enzymes, big ambitions: Mandrake Bio targets a breakthrough in crop gene editing",
-      "source": "AgFunderNews",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUGptT3Y5TkJTR1dVSHVwNlZWWnBfOFJYTnkwY1hRSW4zNWFHYS1tNHZoamo1eWtmTWZPQUhSR19SSGFuSjVqWmI1R0Z0b0xpNldmN2t6eXVRZDhjV0dObTlUcmFNd0JLQzk2YWFnU1JZT0xkNmZyaklpNEZjT0xoOXR3Rk9QOXZBSF83WEZNMUhPdTduZVR5RXB2YkFRR0FLdmcydVdvbFdieVk1TXc?oc=5",
-      "entity": "Mandrake",
-      "entkind": "competitor"
-    },
-    {
-      "date": "2026-12-10",
-      "type": "press",
-      "who": "Mandrake",
-      "title": "Mandrake Bio opens Genome data for AI-led gene editing",
-      "source": "BusinessLine",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbGJxWjR0NDZJbjFpYU5HWkFBdHZRREJ5Mm04ZDRiQllDTUtIZGJGaHA5eVVZbFY4bV8yRFpXNjBRSHo4WVBITVdscnpra2EtWjVyZzAzcjFwUWExQ2RRQzB2S3pPVGFzM096SURMZGM5YkJOa1BrV2lfWXJzdEstNUZrMXU4U1o1VjRwNEhPVmV5aE5oWU43UGVXTVNzNXFYclZjM0lFb2J0UkdlZTFQaGQ0QlpUQTFpTGZ6S2lra3NGMzFYak9iQzJFRDV5SE9BeGd1bXlfek3SAd8BQVVfeXFMUHRPcHlzYWs4Q0tmU2p3QkxpX3EyY093QmFjTEczMXdGRU94bk13cVhEbDN5RHBXR0N4cWVZcHk1V1ZPWFZ1WDhrNjkwME03UWxiY0dNa2ZDeVNwamlVWEdUX0pMekg0R3ptMkliYzB4YnBGT1Z6N2xnMF92REZuUUpKSjJlVjdFMUVxdkd6VE5zOFdJbHFncjFKazJaLXNpUmFSS3ViYnNFaUtHNkZzd3h5QllKNjB2ZFVvWjAxOWZteG1nVzJlVTRENVZQVkduS0dJbnZWSHB6OEVTNDVwNA?oc=5",
-      "entity": "Mandrake",
-      "entkind": "competitor"
-    },
-    {
-      "date": "2026-12-10",
-      "type": "press",
-      "who": "Mandrake",
-      "title": "Mandrake Bio Opens TerraBase Protein Data for AI Research",
-      "source": "Voice of Healthcare",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTnZ4bWdMSTR0MkRUVi1wLXphS0ppaDRmNmtCZ3NkdDVHR244NlZQZDJQM3RjczktUHNjcC0ta0ZTa0EzQ29iZFJqQ2hKUFV0STA4cHFlRURra2kyM2EzY2F6V2J2dGJTWWUyN2RWZ1pjaVZJU2M5RG1LMVIzb0IwNC1VMnFSM3l5LUYyeHpiaHF2V25hbWVSREx2YUk?oc=5",
-      "entity": "Mandrake",
-      "entkind": "competitor"
-    },
-    {
-      "date": "2026-12-10",
-      "type": "press",
-      "who": "Mandrake",
-      "title": "Mandrake Bio Open-Sources Protein Catalogues for AI-Driven Gene Editing",
-      "source": "NUFFOODS Spectrum",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeFFUQjBuZnJ0Q2FGcVptb2ZKdFJIR3c0Rzg4RmY0Yktqbjc2RHoxam9NUlR3TjY2aHl4Y1hrTm1hakVQU2xTOXlFMUlGV3ZzWFVlaUNiRmp6RFlyS2dNV1NHLVQ4UHp6TVZxdVJZMXRRQWFQZHdWRGxZd1hTelA2cnZaT3ZNQlpmMHo5MWdlekY4enFSM2lyT0JMVmJTWk9UbFFxUzRBMHJvZjRyWkZaa1ZQeDBjcDdJdHc?oc=5",
-      "entity": "Mandrake",
-      "entkind": "competitor"
     },
     {
       "date": "2026-12-09",
@@ -335,16 +163,6 @@
     },
     {
       "date": "2026-12-08",
-      "type": "press",
-      "who": "Jennifer Doudna",
-      "title": "Nobel Laureate Jennifer Doudna and the Journey of Discovery",
-      "source": "UC San Diego Today",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVzViTWZjV3lvZzY2VGh6by1ndWNCVmZHcHNGMjAzUmVWRjRER1prX1ExcjI5Q1V0N3V6YUNvRHVmb3dOOVFxaWVQSkZDOFZVM3RwMEdBNzJNSkEzOURxekhtUEltZzNUZ2VxZ0JJQ3ZnTUtNM01YU0NISFZRNEk0ZFpwSWhiZ3kza1VQRW80cUdiUQ?oc=5",
-      "entity": "Jennifer Doudna",
-      "entkind": "person"
-    },
-    {
-      "date": "2026-12-08",
       "type": "social",
       "who": "Tristan Bepler",
       "title": "The @openprotein.bsky.social team is at #NeurIPS2026 in Sydney presenting on some of our new work -Gibbs in the SymBioChem workshop (openprotein.ai/p…",
@@ -353,41 +171,11 @@
     },
     {
       "date": "2026-12-07",
-      "type": "press",
-      "who": "Prime Medicine",
-      "title": "Prime Medicine: Paying For Hope Before The Liver Data (NASDAQ:PRME)",
-      "source": "Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSXYzZDgwa1V5UW1LS3NVQ2Qwa09zSHZ0a3MwVWtYVzVLbmdHWm4wdkhBUUd6YkxKVm1rOElULUk4TF9IRWMwc3pXcDdxcFk0X0c2RExhQnJycWpid05idVVNNE9oSExLb05RR2wyU2pLRVhrM1puSy14LWR5d3NmcUhDc2wtX0todGJFY2I4SGZWUkFpQ0xnNFNKNA?oc=5",
-      "entity": "Prime Medicine",
-      "entkind": "competitor"
-    },
-    {
-      "date": "2026-12-07",
-      "type": "press",
-      "who": "Intellia",
-      "title": "Intellia Therapeutics: Quantifying The Upside Of Its Commercial Inflection Point",
-      "source": "Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYlJHZWVMZGQ0RjMwY0NSQzFDNWpGXzFRMDJBa1lNMjU0ay12SWlnMjY0U0JNVDVZbDM5elhncFVyNGVRSzF3N1RYZ3ZocGg5LWREc29IelB5UWVBLTZEcWhlNzBESVpXNmNrTXNUQXdBa3NkdnE0NmxXaURVY2xuRS1xN2M5a0stdV9BZXhyZkxtTUE3enBKWG4yNjRKQ2hIaWcya1hKeUNUdjVZTVdwWDhMSHZMelBsZ3dTNg?oc=5",
-      "entity": "Intellia",
-      "entkind": "competitor"
-    },
-    {
-      "date": "2026-12-07",
       "type": "social",
       "who": "Mohammed AlQuraishi",
       "title": "Immensely excited for (and proud of!🙂) Alisia to be starting her own lab at EPFL! She is an amazing scientist, an awesome person, and will be a pheno…",
       "source": "Bluesky",
       "url": "https://bsky.app/profile/moalquraishi.bsky.social/post/3n43sohj75c25"
-    },
-    {
-      "date": "2026-12-01",
-      "type": "press",
-      "who": "Profluent",
-      "title": "Profluent Launches Design Studio, an Autopilot for Protein Engineering",
-      "source": "Business Wire",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQmhNSFkyZl8wcm42ZThFMFhXQlhNZ3RYNy1MekZrRzJuZ1lCWmhPcEtBd0xSbHNXY0NET3VLMm1DZlJabnJBaGRtV3pnN2xMaXZRSWNUZUJZMXJ2RlpHeWxwMnU3aFl2dEFPWWlYaXh0MnVGZ2E0dVdobUJwRi00M202cjdUMHdIUXlOT3F3ckczSzVTc1ZQUE1TemVsalpLRjZuRmxQU2JHRTF6NWNBb093OHB2V203WHNIZVBrcGJEb2RR?oc=5",
-      "entity": "Profluent",
-      "entkind": "competitor"
     },
     {
       "date": "2026-12-01",
@@ -422,32 +210,12 @@
       "url": "https://bsky.app/profile/tbepler.bsky.social/post/3n3mhhgrvnc2s"
     },
     {
-      "date": "2026-11-30",
-      "type": "press",
-      "who": "Frances Arnold",
-      "title": "How gaps in biology’s ‘infinite library’ inspired Frances Arnold’s winning work",
-      "source": "Nature",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mRDJfc0JqRU9SSWM1cUFqcTU4TllrdFpUUFhwdm00LVFLcnFhc2RJWnFEUTdHQVVwVmR5Z3pnX01lSFJKUUxFNVVIXy0tUVFfeVMxd3d0Z3dodmdaSFRR?oc=5",
-      "entity": "Frances Arnold",
-      "entkind": "person"
-    },
-    {
       "date": "2026-11-25",
       "type": "social",
       "who": "Kevin K. Yang 楊凱筌",
       "title": "Measure the effect of 2M different combinations for the 5 N-terminal residues on protein stability in E. coli. @kunjapur.bsky.social www.nature.com/a…",
       "source": "Bluesky",
       "url": "https://bsky.app/profile/kevinkaichuang.bsky.social/post/3n36bqldrss2h"
-    },
-    {
-      "date": "2026-11-24",
-      "type": "press",
-      "who": "Jennifer Doudna",
-      "title": "Caribou Biosciences, Berkeley biotech company co-founded by Jennifer Doudna, is closing",
-      "source": "Berkeleyside",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMzRNUjhiVW1acTNOTjVqMWtKOWkydlpfeEJzMGtvSjhiZV9CS1EtNlVIcWpFU2R5UGVnb19HZjYwNjJDdF9lTHZJTmFSbzA5RjBnbzRQUkVTTERhRE1FWmxfNE1HaEpXbGZIQkNZY3lvVjRlV3lrVHg4dTZqa3Fkc3FEbVFPT2ZvYk1wUG9yeE9LLWFGUGhlUWlVSzEzU1RpdExEMl9jcXBaUHY1TWxCVUNWMnh0ajBsYXk1b0UxVVdjTU0?oc=5",
-      "entity": "Jennifer Doudna",
-      "entkind": "person"
     },
     {
       "date": "2026-11-24",
@@ -474,40 +242,12 @@
       "url": "https://bsky.app/profile/ginaelnesr.bsky.social/post/3n2wtm6i7qc2y"
     },
     {
-      "date": "2026-11-22",
-      "type": "social",
-      "who": "Gina El Nesr",
-      "title": "Our de novo phosphatase is now published in @science.org! In zero-shot, we designed a promiscuous metalloenzyme with activity comparable to natural e…",
-      "source": "Bluesky",
-      "url": "https://bsky.app/profile/ginaelnesr.bsky.social/post/3n2woggxoxc2n"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "press",
-      "who": "Nathan Benaich",
-      "title": "Our investment in LATO",
-      "source": "Air Street Press",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1oX2RiXzNYc0Qycm9HdGJwVklXX0JJeUJsTTktMkF0SVlLUmpZUGRmMlYySUNHMlUtcmNQS3RMOEhQeHFGbDNJZ1hSTnlnME1qdlBibGZjaDgtV2NMU1k1aTJTc3V6UGdvWDVIYVRFUmdOa2czUWNlRg?oc=5",
-      "entity": "Nathan Benaich",
-      "entkind": "person"
-    },
-    {
       "date": "2026-11-19",
       "type": "social",
       "who": "Kevin K. Yang 楊凱筌",
       "title": "Pretrained protein models still struggle with biophysics, as shown by their inability to learn 15N chemical shifts. @hkws.bsky.social www.biorxiv.org…",
       "source": "Bluesky",
       "url": "https://bsky.app/profile/kevinkaichuang.bsky.social/post/3n2okco57nk2i"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "press",
-      "who": "Cradle",
-      "title": "argenx expands use of Cradle's AI protein-design platform",
-      "source": "Dealroom",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeUQ0QjlseHhqQkw4ek5IRm9FeGtwNG45OFduQ0RaTzhtbnN6d05CYnE3b0pGN2pDSmk2ZUo0Wl9oOGhXclVsY1NYZVFCYU4zSkF0cXZaNGVWYU9sTDhqQmozaFRkVk04WEpGNFdCZmhGT0VEUUpFZEFoZVFaYmpkLXhCSWZKdkp3aUNxMnhMYnprdVl0b0E?oc=5",
-      "entity": "Cradle",
-      "entkind": "competitor"
     },
     {
       "date": "2026-11-17",
@@ -518,26 +258,6 @@
       "url": "https://bsky.app/profile/brianhie.bsky.social/post/3n2juqigtbk2w"
     },
     {
-      "date": "2026-11-16",
-      "type": "press",
-      "who": "Johnny Hu",
-      "title": "Menlo Ventures’ 2026 State of AI in Healthcare Report: Healthcare",
-      "source": "The National Law Review",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVW5ERkFGUGxSRzFIdFJLaHV5WU5kSWtnSHQ3QkpGTHcwWnNVWEcyRGFiUWdmMzZaaXZuVDl6VlFqRW9IY1lPVGRjRlRzTlhEWGpmODlxc0pibUJsOEdTSEFLLU5jaVdZLTI3d2VfeWlzTXBWaGU5YVIzWHU2ZTdaejNnUUhTU2tmWU5adTNXV3l1aXExNXNDNDhpMERRNnBraVJfRWhzNVNVTTBQdXIzeWhTVnA?oc=5",
-      "entity": "Johnny Hu",
-      "entkind": "person"
-    },
-    {
-      "date": "2026-11-16",
-      "type": "press",
-      "who": "Johnny Hu",
-      "title": "2026: The State of AI in Healthcare",
-      "source": "Menlo Ventures",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WLWtISHAxQTdueDJQR3kwVVlRc1JIeGw5T3EwVzY5a1I1MnREcFdKUzFjSjA4OUM3UlZIVG5YakJMMUgxaHhvMVRjWlRWN1drTVowTUtWZTJqLV9VUUFHRGNicE1UMGRMLVNtbGs5OVo2TXdDamc?oc=5",
-      "entity": "Johnny Hu",
-      "entkind": "person"
-    },
-    {
       "date": "2026-11-12",
       "type": "social",
       "who": "Kevin K. Yang 楊凱筌",
@@ -546,82 +266,12 @@
       "url": "https://bsky.app/profile/kevinkaichuang.bsky.social/post/3n25fopj72s2s"
     },
     {
-      "date": "2026-11-07",
-      "type": "press",
-      "who": "Jamin Ball",
-      "title": "How Anthropic’s IPO Could Help Finance Its GPUs — Jamin Ball, Altimeter｜Latent Space",
-      "source": "finance.biggo.com",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KRnJULVdlMTBsQzdHSVpDLXgwR3dTOTA2bFlYOHp4TXB3YUdMZGtaM1BaX0FZSVliUmtvQjlwTm84SlJEZXZYWTJndzNtMUhTZ29hSk1vcWV0bW1YWXA0?oc=5",
-      "entity": "Jamin Ball",
-      "entkind": "person"
-    },
-    {
-      "date": "2026-11-06",
-      "type": "press",
-      "who": "Jamin Ball",
-      "title": "Anthropic's $81 Billion Loss Is Mostly a Paper Number, Altimeter's Jamin Ball Says Ahead of Nasdaq Debut",
-      "source": "BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LY00zcmRveWxBUTNqdl9uMGE3QTNvNGFxanI1eEd5TXo2TGQ0aVUyZzRNaGxMWkdFVmpWU05mVmV6TWpJbWxjeUY1aThReGdOTEUwRXktZTNIX00?oc=5",
-      "entity": "Jamin Ball",
-      "entkind": "person"
-    },
-    {
-      "date": "2026-11-05",
-      "type": "press",
-      "who": "Cradle",
-      "title": "UCB Partners With Cradle to Apply AI Across Antibody Discovery and Engineering",
-      "source": "BioPharm International",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN0lLU1JqXzJnNHhnWGx4eUx6Q18zYU1jX3JSOFlYNTZnTkdFNWpISzNMZ3JNUTBDZnBYVHprRktJVmJZMThLRWRaaG42R0F4bmRBaHk5NTYxalJqZ1ZrU18zMHhocjgtMkxxVDd1bXAtbFJvejBSbHhiRDhCU0xlQl9vbzNlNUNKQUxhU1h2V2hYQkloWDc4RkxjbFZwUVdSaFRQS2tnVjlVSU5NdU5mWGVrV19YaHVKMDRIU3hn?oc=5",
-      "entity": "Cradle",
-      "entkind": "competitor"
-    },
-    {
-      "date": "2026-11-04",
-      "type": "press",
-      "who": "Frances Arnold",
-      "title": "Princeton to honor Nobel laureates Frances Arnold ’79 and Mary Brunkow GS ’91 at Alumni Day 2027",
-      "source": "The Daily Princetonian",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZFhXOURXb1g0Z1JyQjZ1d05IRy05enJNeVE2NDJMWmNrTTNsTEF1MkZnc3dTS21jRVNGdG96SVFvUC1kcV9Gay05Y24tN09IV3QzeU43U1JKeXlQdF9NaV9sSGxJT1pBcWNxd2V5V2VrbXhoT2Vmb3RRTzVBeWFSZkNkU1hoOWpPWjFNUUhYcktKMFJaa0hhOGdYaU5QS3FnMllsUzlXZDF1UXhPSHVBeHFXbXFNclpLN2ZTT2J0OUI3dGh1RjdfSzNBa0t6YjV5TmhBNUlGVTg?oc=5",
-      "entity": "Frances Arnold",
-      "entkind": "person"
-    },
-    {
-      "date": "2026-10-30",
-      "type": "press",
-      "who": "David Liu",
-      "title": "No Nonsense: David Liu Lauds Progress in Disease-Agnostic Gene Editing at ESGCT",
-      "source": "Genetic Engineering and Biotechnology News",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTTlnRlVKN0pjZFJYYklKdS1HdlNJVjFCdk96UjBSQjdMcG5Sd3h2NlJDN2l0d2RlODVHZzVDQmRqUXAxTFc3OXhFNXROWEJtcHprTjQ3UzBteERiT284NHdCcGhWbmNiTWl1bFJ4QkdpcDNoX3J3QlNhQnMwTnlWZVpZaDFYVUtxall1V04xcXJCbTZEMXl6a1RGYkZ1Uk9iUUNsUGd2X0NuZzFfblA5WHFkclpXSzdkZERZeDVaWHZzaG0zaW5B?oc=5",
-      "entity": "David Liu",
-      "entkind": "person"
-    },
-    {
       "date": "2026-10-30",
       "type": "social",
       "who": "Arc Institute",
       "title": "Programming where and when genes are expressed is a key goal in biology and therapeutic engineering. In a new preprint, @brianhie.bsky.social, Alex H…",
       "source": "Bluesky",
       "url": "https://bsky.app/profile/brianhie.bsky.social/post/3mz4csdwsg22b"
-    },
-    {
-      "date": "2026-10-26",
-      "type": "press",
-      "who": "Jennifer Doudna",
-      "title": "JENNIFER DOUDNA",
-      "source": "NobelPrize.org",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQY1hIcFBvdDczS3YzR3g5YzA5cG9zWjYyOEdfOHg2RmtFWEJUQUt6VENjYWZCV1d5MFZITWZqRWlBREEwQlFySmxYTEJ1ZUxNRVdKeUQxR0ZORXA2SmJhbFE5RFYtbUVRSzRZMDlHYUV3em13VUNPOElrd1dhdjNOTm45dw?oc=5",
-      "entity": "Jennifer Doudna",
-      "entkind": "person"
-    },
-    {
-      "date": "2026-10-18",
-      "type": "press",
-      "who": "Nathan Benaich",
-      "title": "Join us 10/27 in NYC for the State of AI 2026 meetup",
-      "source": "Air Street Press",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yUHV5Z0ZCbHBicmNhazYxbVpnYUZtREZ6RVZENU9sUkt6aWlETGtjVEhDTEdZT2FzdFVtVEM5dkxRWFhUbXZGM3VnaDVGa1luOEEtTnpn?oc=5",
-      "entity": "Nathan Benaich",
-      "entkind": "person"
     },
     {
       "date": "2026-10-15",
@@ -696,372 +346,473 @@
       "url": "https://bsky.app/profile/uwproteindesign.bsky.social/post/3mxp3iw7wok2o"
     },
     {
-      "date": "2026-10-08",
-      "type": "press",
-      "who": "Frances Arnold",
-      "title": "Nobel laureates Frances Arnold ’79 and Mary Brunkow *91 to receive top alumni awards",
-      "source": "Princeton University",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdEh5VWdWX0htaTlFbDBsRS1BaEpIZVJqVXpUaS02RW1xQlFEVl9ueW42aEVJeEl3dXFVaHZQQ1VwYTVMUFNfRGRuUVNnc2tkUmZDQkhYUzFHWlNzZzdWWTJqOWtLdWJUMWlSVzZjMGktclBEdDJOWlRzSUdxTzBRbUNGYzhpTVBFcTIyU3lOWDZJU1ItYTd5Y0dtaWpKQkEzSkFvWmNXVjlXcnVDT1dESHRrQlpCRGFCbllkZHZB?oc=5",
-      "entity": "Frances Arnold",
-      "entkind": "person"
+      "date": "2026-10-07",
+      "type": "social",
+      "who": "Kasper Krunderup Jakobsen",
+      "title": "We further validated LIDS on protein language model (PLM) oracles in silico. It is very fast. Here, LIDS can find the optimum in 2 experimental round…",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/lizbwood.bsky.social/post/3mxbznnxg452y"
     },
     {
-      "date": "2026-10-08",
-      "type": "press",
-      "who": "Nathan Benaich",
-      "title": "The State of AI Report 2026",
-      "source": "Air Street Press",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16enFaeDhNVU92Mk13eWR5QUtiQ0VYRjhPTVhOdXNtTk83RHBwWEJIYUdlTk90emV6TzZzUDdubldYc0dlbWZJQVktTXdaeFB1eEhwVU8zMjFtZw?oc=5",
-      "entity": "Nathan Benaich",
-      "entkind": "person"
+      "date": "2026-10-07",
+      "type": "social",
+      "who": "Kasper Krunderup Jakobsen",
+      "title": "How do lab-in-the-loop ML systems learn most efficiently? How can you pack as much information as possible into an experiment? We explored this in ou…",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/lizbwood.bsky.social/post/3mxbznfdtqk2y"
+    },
+    {
+      "date": "2026-10-05",
+      "type": "social",
+      "who": "Kevin K. Yang 楊凱筌",
+      "title": "Combine a chemical knowledge, generative modeling, and structure prediction into a pipeline that can design enzymes for new-to-nature chemistry. @zac…",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/francesarnold.bsky.social/post/3mx5v6mzp6c2l"
+    },
+    {
+      "date": "2026-09-26",
+      "type": "social",
+      "who": "Marc Sommer",
+      "title": "📢 To everyone on the job market who has a vision for neuroscience applied to biomedical applications & technological innovation: The Duke Department …",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/scottsoderling.bsky.social/post/3mwgvmfetnc24"
+    },
+    {
+      "date": "2026-09-24",
+      "type": "social",
+      "who": "Elizabeth Wood, PhD",
+      "title": "You can read more at jurabio.com/blog/cvs or access the preprint at jurabio.com/s/cvs.pdf Thanks for giving it a read.",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/lizbwood.bsky.social/post/3mwbdji2sln2m"
+    },
+    {
+      "date": "2026-09-24",
+      "type": "social",
+      "who": "Elizabeth Wood, PhD",
+      "title": "cVS enables pre-training, fine-tuning and hardware adaptation for variational synthesis, so the language modeling toolbox can be redeployed to explor…",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/lizbwood.bsky.social/post/3mwbdji2rmf2m"
+    },
+    {
+      "date": "2026-09-24",
+      "type": "social",
+      "who": "Elizabeth Wood, PhD",
+      "title": "We manufactured ~1 quadrillion samples, whose distribution tightly matched the variational synthesis model’s distribution.",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/lizbwood.bsky.social/post/3mwbdjhanof2m"
+    },
+    {
+      "date": "2026-09-23",
+      "type": "social",
+      "who": "Kevin K. Yang 楊凱筌",
+      "title": "A genome language model reveals the interactions hidden in non-coding DNA, pointing to new putative RNAs and repetitive elements in bacterial genomes…",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/brianhie.bsky.social/post/3mw7kwizxys2r"
+    },
+    {
+      "date": "2026-09-18",
+      "type": "social",
+      "who": "Tatta Bio",
+      "title": "We're excited to share our new preprint! In collaboration with the @keaslinglab.bsky.social at UC Berkeley, we made gLM2 generative and used it to re…",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/microyunha.bsky.social/post/3mvsfh7cgnk2s"
+    },
+    {
+      "date": "2026-09-16",
+      "type": "social",
+      "who": "lucapinello.bsky.social",
+      "title": "Inspired by Gibson cloning, we describe prime assembly, now published, for in cellulo targeted integration of gene-sized DNA fragments using prime ed…",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/lucapinello.bsky.social/post/3mvntxihc4s2t"
+    },
+    {
+      "date": "2026-09-15",
+      "type": "social",
+      "who": "Yunha Hwang",
+      "title": "Microbial genomes have been extensively mined for new proteins, but the noncoding sequences between genes remain largely unexplored despite encoding …",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/microyunha.bsky.social/post/3mvl6ilsid22w"
+    },
+    {
+      "date": "2026-09-04",
+      "type": "social",
+      "who": "Yunha Hwang",
+      "title": "This one is really special to me! As someone who probably spends more time on UniProt than on Google, I’m incredibly proud that SeqHub search is now …",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/microyunha.bsky.social/post/3mupbujlx5c2s"
+    },
+    {
+      "date": "2026-09-03",
+      "type": "social",
+      "who": "Brian Hie",
+      "title": "Cool to see Germinal successfully design VHH antibodies with in vivo protection against cobra venom. Congrats to the team! www.biorxiv.org/content/10…",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/brianhie.bsky.social/post/3munjp6qxwc22"
+    },
+    {
+      "date": "2026-09-03",
+      "type": "social",
+      "who": "Philip Romero",
+      "title": "How good are LLM agents at protein design? We developed BioDesignBench: 76 expert-curated design tasks for evaluating scientific agents. Benchmark, r…",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/philromero.bsky.social/post/3munkdkm7222t"
+    },
+    {
+      "date": "2026-08-28",
+      "type": "social",
+      "who": "Janani Durairaj (Jay)",
+      "title": "Some exciting news: I'm joining the University of Lausanne @unil.bsky.social @dbc-unil.bsky.social as an Assistant Professor next month 🎉 My group wi…",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/moalquraishi.bsky.social/post/3mu5sph34yc2e"
+    },
+    {
+      "date": "2026-08-24",
+      "type": "social",
+      "who": "Nature Methods",
+      "title": "ProteinDPO: a protein language model for stability prediction and generation of thermostable protein sequences. @brianhie.bsky.social www.nature.com/…",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/brianhie.bsky.social/post/3mttwlgenek2g"
+    },
+    {
+      "date": "2026-08-18",
+      "type": "social",
+      "who": "Philip Romero",
+      "title": "What if AI could interact directly with biology? Congrats to Coban, who gave AI the ability to experiment and learn through feedback. Over 25 autonom…",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/philromero.bsky.social/post/3mtenyaqmws22"
+    },
+    {
+      "date": "2026-08-15",
+      "type": "social",
+      "who": "Sergey Ovchinnikov",
+      "title": "getting close to recreating Jane Richardson's style 😎",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/scottsoderling.bsky.social/post/3mt3jaxmmqk2f"
+    },
+    {
+      "date": "2026-08-14",
+      "type": "social",
+      "who": "ISCB News",
+      "title": "🚨DUE TODAY: Abstract submissions to NECB 2026! Submit your abstract to the NECB symposium by Friday, August 14 at 11:59 PM ET to be considered for a …",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/lucapinello.bsky.social/post/3mszz255j7b26"
+    },
+    {
+      "date": "2026-08-14",
+      "type": "social",
+      "who": "Luca Pinello",
+      "title": "Last call! Tomorrow, Aug 14, is the deadline for NECB 2026 abstracts. Want to present a poster or selected talk this October at Microsoft Research Ne…",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/lucapinello.bsky.social/post/3msz6jpovjc2u"
+    },
+    {
+      "date": "2026-08-13",
+      "type": "social",
+      "who": "Tatta Bio",
+      "title": "You can now explore DNA in SeqHub. Click into any gene or intergenic region within a contig to retrieve and copy nucleotides.",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/microyunha.bsky.social/post/3msxwju4ye22r"
+    },
+    {
+      "date": "2026-08-11",
+      "type": "social",
+      "who": "Max Fürst",
+      "title": "Extraordinary blog post by @moalquraishi.bsky.social moalquraishi.wordpress.com/2026/08/10/a... Starting with the question on whether workaphiles wil…",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/moalquraishi.bsky.social/post/3mstcsd6i2s26"
+    },
+    {
+      "date": "2026-08-08",
+      "type": "social",
+      "who": "francesarnold.bsky.social",
+      "title": "one.npr.org/i/fis-583350... 👍👍wonderful @scifri.bsky.social @francesarnold.bsky.social @nobelprize.org",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/francesarnold.bsky.social/post/3mslrys5k522e"
+    },
+    {
+      "date": "2026-08-06",
+      "type": "social",
+      "who": "Tatta Bio",
+      "title": "SeqHub protein searches now show which regions of a predicted structure are tied to specific biological functions or evolutionary patterns, powered b…",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/microyunha.bsky.social/post/3msgacvnboc2m"
+    },
+    {
+      "date": "2026-07-24",
+      "type": "social",
+      "who": "Randy Read 🇨🇦🇬🇧",
+      "title": "If you're a UK scientist depending on national facilities like Diamond Light Source, please consider signing this letter! openletter.earth/open-lette…",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/moalquraishi.bsky.social/post/3mrfmqihsl225"
+    },
+    {
+      "date": "2026-07-17",
+      "type": "social",
+      "who": "Luca Pinello",
+      "title": "2/ Thank you to @microsoft.com Research New England for hosting, @iscb.bsky.social for partnering with us, and my co-organizers @kevinkaichuang.bsky.…",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/lucapinello.bsky.social/post/3mquq4kzt6k2x"
+    },
+    {
+      "date": "2026-07-17",
+      "type": "social",
+      "who": "Luca Pinello",
+      "title": "1/ I'm excited to share that we're launching NECB 2026, the inaugural New England Computational Biology Symposium. Oct 1-2 at Microsoft Research New …",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/lucapinello.bsky.social/post/3mquq4itafc2x"
+    },
+    {
+      "date": "2026-07-13",
+      "type": "social",
+      "who": "Philip Romero",
+      "title": "Congratulations to Jeonghyeon on presenting our work on antibody language modeling at the ICML 2026 main track in Seoul! A great milestone for the pr…",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/philromero.bsky.social/post/3mqk5oyfbhk2i"
+    },
+    {
+      "date": "2026-06-27",
+      "type": "social",
+      "who": "Frances Arnold",
+      "title": "inpreparation.substack.com/p/frances-ar... I love satire!",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/francesarnold.bsky.social/post/3mpbreoi3y22k"
+    },
+    {
+      "date": "2026-05-15",
+      "type": "social",
+      "who": "Gozde Demirer",
+      "title": "Caltech Chemical Engineering is recruiting a long-term lecturer! Reach out if you’re interested and have any questions. applications.caltech.edu/job/…",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/francesarnold.bsky.social/post/3mlwh2szm622x"
+    },
+    {
+      "date": "2026-02-19",
+      "type": "social",
+      "who": "Philip Romero",
+      "title": "Introducing AlphaFast 🚀. AF3 is transformative but too slow for large-scale protein design. My students Ben and Jeonghyeon made it 10-100x faster usi…",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/philromero.bsky.social/post/3mf7vq7lvpk2v"
+    },
+    {
+      "date": "2026-01-14",
+      "type": "social",
+      "who": "Sam Rodriques",
+      "title": "Blog: edisonscientific.com/articles/exp... Try it: platform.edisonscientific.com",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/sgrodriques.bsky.social/post/3mcfiy5q3zd2o"
+    },
+    {
+      "date": "2026-01-14",
+      "type": "social",
+      "who": "Sam Rodriques",
+      "title": "Read about it on our blog (link below), and try it on our website. Academics get three free runs per month. (It's also now way easier to try, since y…",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/sgrodriques.bsky.social/post/3mcfiy5q3232o"
+    },
+    {
+      "date": "2026-01-14",
+      "type": "social",
+      "who": "Sam Rodriques",
+      "title": "This allowed it to come up with a plausible mechanism for its initial finding using other datasets, all without human intervention. In our testing so…",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/sgrodriques.bsky.social/post/3mcfiy5q22t2o"
+    },
+    {
+      "date": "2026-01-14",
+      "type": "social",
+      "who": "Sam Rodriques",
+      "title": "In our blog post (link below), we describe how Kosmos was able to take a finding about TGFb signaling and the extracellular matrix in pancreatic canc…",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/sgrodriques.bsky.social/post/3mcfiy5pz3l2o"
+    },
+    {
+      "date": "2026-01-14",
+      "type": "social",
+      "who": "Sam Rodriques",
+      "title": "We've seen runs where it will come up with a finding, try to replicate it in other datasets, fail, and then iterate on its hypothesis until it finds …",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/sgrodriques.bsky.social/post/3mcfiy5pz3k2o"
+    },
+    {
+      "date": "2026-01-14",
+      "type": "social",
+      "who": "noeliaferruz.bsky.social",
+      "title": "Save the date: April 9 from 4pm to 6pm CET. Our department is hosting an online seminar with @noeliaferruz.bsky.social @sdomcke.bsky.social @const-ae…",
+      "source": "Bluesky",
+      "url": "https://bsky.app/profile/noeliaferruz.bsky.social/post/3mcf6bjei7c2w"
     }
   ],
   "research": [
     {
-      "title": "The Alzheimer's disease-associated rs28834970 variant in PTK2B impairs electrical activity and regulates Tau phosphorylation and APP processing in human neuronal cultures",
-      "institution": "Univ. Lille, Inserm, CHU Lille, Institut Pasteur de Lille, U1167 - RID-AGE",
-      "source": "bioRxiv",
-      "date": "2026-10-30",
-      "url": "https://doi.org/10.64898/2026.10.26.761842",
-      "type": "preprint"
+      "title": "CRISPR/Cas-Mediated Genome Editing in Crop Plants: Recent Technological Advances, Trait Improvement, and Emerging Challenges",
+      "institution": "",
+      "source": "Advanced International Journal of Multidisciplinary Research",
+      "date": "2026-12-28",
+      "url": "https://doi.org/10.62127/aijmr.2026.v04i06.1651",
+      "type": "paper"
     },
     {
-      "title": "High-resolution temporal profiling reveals synchronized dynamics of the mouse gut microbiome",
-      "institution": "RIKEN",
-      "source": "bioRxiv",
-      "date": "2026-10-30",
-      "url": "https://doi.org/10.64898/2026.03.26.714232",
-      "type": "preprint"
+      "title": "Precision genome engineering for next-generation rice improvement",
+      "institution": "Tamil Nadu Agricultural University",
+      "source": "Plant Science Today",
+      "date": "2026-12-28",
+      "url": "https://doi.org/10.14719/pst.18641",
+      "type": "paper"
     },
     {
-      "title": "A portable C-terminal rheostat calibrates RecE/Redα exonuclease activity for enhanced bacterial recombineering",
-      "institution": "Shandong University",
-      "source": "bioRxiv",
-      "date": "2026-10-30",
-      "url": "https://doi.org/10.64898/2026.10.29.762211",
-      "type": "preprint"
+      "title": "Base and Prime Editing for Functional Dissection and Allelic Tuning in Plants",
+      "institution": "Nanjing Forestry University",
+      "source": "Plant Innovation Journal",
+      "date": "2026-12-25",
+      "url": "https://doi.org/10.62762/pij.2026.900841",
+      "type": "paper"
     },
     {
-      "title": "Compost from urban biowaste shapes the bacterial community and its functional traits in the rhizosphere of tomato plants",
-      "institution": "University of Padova, Dep. of Biology and Botanical Garden, Padova, IT",
-      "source": "bioRxiv",
-      "date": "2026-10-30",
-      "url": "https://doi.org/10.64898/2026.10.28.762700",
-      "type": "preprint"
+      "title": "CRISPR/Cas-Mediated Engineering of Plant Immunity for Durable Disease Resistance: Molecular Targets, Editing Strategies and Translational Challenges",
+      "institution": "Samarkand State University named after Sharof Rashidov",
+      "source": "International Journal of Molecular Sciences",
+      "date": "2026-12-24",
+      "url": "https://doi.org/10.3390/ijms0004734844",
+      "type": "paper"
     },
     {
-      "title": "Two genomes in one mitochondrion: mitochondrial heteroplasmy and mitogenome dynamics in Chlamydomonas reinhardtii",
-      "institution": "University of Maryland Center for Environmental Science",
-      "source": "bioRxiv",
-      "date": "2026-10-30",
-      "url": "https://doi.org/10.64898/2026.10.29.759696",
-      "type": "preprint"
+      "title": "Optimalisasi Sistem CRISPR/Cas Untuk Meningkatkan Efisiensi dan Presisi Genome Editing pada Jagung (Zea mays)",
+      "institution": "State University of Makassar",
+      "source": "BIO-CONS: Jurnal Biologi dan Konservasi",
+      "date": "2026-12-23",
+      "url": "https://doi.org/10.31537/biocons.v8i2.3170",
+      "type": "paper"
     },
     {
-      "title": "Abundance-weighted analysis and deep functional metagenomic selection reveals unrecognized diversity of soil-derived streptothricin acetyltransferases",
-      "institution": "University of Illinois Urbana-Champaign",
-      "source": "bioRxiv",
-      "date": "2026-10-30",
-      "url": "https://doi.org/10.64898/2026.10.29.762622",
-      "type": "preprint"
+      "title": "Towards parallelization in microbial biosynthetic gene cluster editing",
+      "institution": "ARC Centre of Excellence for Innovations in Peptide and Protein Science",
+      "source": "Current Opinion in Microbiology",
+      "date": "2026-12-14",
+      "url": "https://doi.org/10.1016/j.mib.2026.102853",
+      "type": "paper"
+    },
+    {
+      "title": "Structural basis of a two-enzyme handoff during completion of target-primed reverse transcription",
+      "institution": "Columbia University",
+      "source": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "date": "2026-12-14",
+      "url": "https://doi.org/10.64898/2026.12.11.773296",
+      "type": "paper"
+    },
+    {
+      "title": "Directed evolution of an m6A eraser for site-selective epitranscriptome editing",
+      "institution": "Boston College",
+      "source": "Nature Methods",
+      "date": "2026-12-07",
+      "url": "https://doi.org/10.1038/s41592-026-03365-7",
+      "type": "paper"
+    },
+    {
+      "title": "Perspective of microbial genome editing based on a three-module-framework: DNA targeting, cleavage and repair",
+      "institution": "Tsinghua University",
+      "source": "Synthetic and Systems Biotechnology",
+      "date": "2026-12-05",
+      "url": "https://doi.org/10.1016/j.synbio.2026.11.007",
+      "type": "paper"
+    },
+    {
+      "title": "Recent Advances in Gene Editing Applied to Biotechnology",
+      "institution": "Universidad Popular Autónoma del Estado de Puebla",
+      "source": "Journal of Genome Biotechnology and Genetics",
+      "date": "2026-12-03",
+      "url": "https://doi.org/10.3390/jgbg1030022",
+      "type": "paper"
+    },
+    {
+      "title": "Emerging genome editing technologies in cotton: next-generation tools and future perspectives",
+      "institution": "Tamil Nadu Agricultural University",
+      "source": "Journal of Cotton Research",
+      "date": "2026-12-01",
+      "url": "https://doi.org/10.1186/s42397-026-00289-7",
+      "type": "paper"
+    },
+    {
+      "title": "Precision multiplex editing for cellular immunotherapy: base editors and advanced integration techniques",
+      "institution": "University of Minnesota",
+      "source": "Frontiers in Genome Editing",
+      "date": "2026-11-26",
+      "url": "https://doi.org/10.3389/fgeed.2026.1953927",
+      "type": "paper"
+    },
+    {
+      "title": "Crispr-Edited Medicinal Plants For Enhanced Phytochemical Yield",
+      "institution": "",
+      "source": "Zenodo (CERN European Organization for Nuclear Research)",
+      "date": "2026-11-26",
+      "url": "https://doi.org/10.5281/zenodo.24549304",
+      "type": "paper"
+    },
+    {
+      "title": "A prime-editing-based strategy for pooled protein tagging and subcellular localization mapping",
+      "institution": "Children's Hospital of Philadelphia",
+      "source": "Nature Cell Biology",
+      "date": "2026-11-23",
+      "url": "https://doi.org/10.1038/s41556-026-02110-8",
+      "type": "paper"
+    },
+    {
+      "title": "Harnessing CRISPR-Cas9 for oncology: from gene editing to clinical potential",
+      "institution": "Taibah University",
+      "source": "Frontiers in Oncology",
+      "date": "2026-11-23",
+      "url": "https://doi.org/10.3389/fonc.2026.1905881",
+      "type": "paper"
+    },
+    {
+      "title": "From CRISPR to crop design: Next-generation precision breeding",
+      "institution": "Shri Guru Ram Rai University",
+      "source": "Scientific African",
+      "date": "2026-11-22",
+      "url": "https://doi.org/10.1016/j.sciaf.2026.e03775",
+      "type": "paper"
     }
   ],
-  "entity_news": {
-    "Profluent": [
-      {
-        "date": "2026-12-01",
-        "title": "Profluent Launches Design Studio, an Autopilot for Protein Engineering",
-        "source": "Business Wire",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQmhNSFkyZl8wcm42ZThFMFhXQlhNZ3RYNy1MekZrRzJuZ1lCWmhPcEtBd0xSbHNXY0NET3VLMm1DZlJabnJBaGRtV3pnN2xMaXZRSWNUZUJZMXJ2RlpHeWxwMnU3aFl2dEFPWWlYaXh0MnVGZ2E0dVdobUJwRi00M202cjdUMHdIUXlOT3F3ckczSzVTc1ZQUE1TemVsalpLRjZuRmxQU2JHRTF6NWNBb093OHB2V203WHNIZVBrcGJEb2RR?oc=5"
-      },
-      {
-        "date": "2026-10-01",
-        "title": "BioMarin and Profluent partner on AI-designed enzyme therapies",
-        "source": "Pharmaceutical Technology",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbHlucjMwcV9Xb2ozUDhVWDJGek1rdkRORk52M0g2SlUyZG51VGY3YktnX3Q0QWJLdmprcFpQZE96TGFaaElvb1JkZUhuR1lqb0NJUVFYWGczX3ItYlNVWnNJWnB6ZjM1NU1sMlVsQ0l5VWYzdVZiR29ReGJOSjd4b0hnT3YycVNIWWVQQ0N3cw?oc=5"
-      }
-    ],
-    "Generate Biomedicines": [
-      {
-        "date": "2026-12-28",
-        "title": "Generate Biomedicines, Inc. (ZE8.F) balance sheet",
-        "source": "Yahoo Finance UK",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VRlRKdDR6MGZPck1SZ1FrVVlma09BZEpEMFdwR2Zha1d0MW1Hc3BjUmM4bElWUVNia2RqX25QSTc5dC1XdDZkbnB1UUZicHlXUVg2MDFkLU1kdTl5eFNBcVZSOUMzdw?oc=5"
-      },
-      {
-        "date": "2026-12-27",
-        "title": "Generate Biomedicines (Nasdaq:GENB) - Stock Analysis",
-        "source": "Simply Wall St",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZkpMcDdGaTRiU0V5eHpObElRaHZ1N1EwS0VfU3ZIUmFMNUJkaVVDY1dhc19SeDhyMEQ1bkYwTGhlYmkyM2xiVHYzWi1vY3paTE9yeklKa2ttRU9ReXZwdnJ5MUlheTdnVnhtSi1pdDRPWkg3N2E3R3VjdC1lZkJjWkxSWFJQQjFGRVZ6bUYyc094WEk?oc=5"
-      },
-      {
-        "date": "2026-12-24",
-        "title": "Generate Biomedicines, Inc. Market Cap – NASDAQ:GENB",
-        "source": "TradingView",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xdW55ZktadnNqMHZscXFTVXdBMWZOcnF0V3NwUF95T1FSc2NOSWdzY0VIZy0zOGhGc3pnQUZlQVYxb2RTU0VVLWhhYnRRMmFmdjBUV3luX05IY3A3N2EyQl82bnlDQXZOTE00UmZVUVNmVlh3djdQTXpn?oc=5"
-      },
-      {
-        "date": "2026-12-29",
-        "title": "Zealand Pharma signs $1.2 billion AI drug deal with Generate Biomedicines",
-        "source": "scanx.trade",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSllXaXVSRDZsNXFxbUNabG8wN1NzR1NfRjdJOU5TNTNxUkR4cVlGTXBVaFB2RUZqX2xqSWlwaDFrejYyUlZkT25Eak1UZXByVl9Fd2NqZGY3QVFTalZVeklVbWV3SWhwY0R5NThUZllXNVhIaGNvQm1VTG45MDZhX1RIVnV5dkhsY1c1NDFNZlRVUzcyNGF1Tlc4cFVfdDMwdnNoZTZZS0p5U1BvYUs0V1JJa1pKRzA?oc=5"
-      }
-    ],
-    "Cradle": [
-      {
-        "date": "2026-12-22",
-        "title": "AI protein design moves from computational teams to the bench",
-        "source": "Drug Discovery News",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzNxT05DcTBhYndiNkd2WHdickFEWDdRUkR4QzdmVzNTZUlwVTZCQUZPdlM5SThGQ0Ffa09uaFRhejRHZEVqbERzaW1LQlFRRDhoR0k5TGlKX0NadEZuazJ4Z281ZWgzVVNuU0d6R1l4cTYwaWV2eXBJSmxkTHFYUVJ2cU1tUVpBc2dqaGJvUEVjNzJ0RFZ4dVdqWV8zbktjOGhV?oc=5"
-      },
-      {
-        "date": "2026-10-01",
-        "title": "Hansa Biopharma Partners with Cradle to Advance AI-Driven Protein Design and Engineering",
-        "source": "BioSpace",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMDNCT3JMejg4YmJTdEJBT09yWHZTYTFkdXMtNDBCRUlFWFROMUs0ekt5ZE1yX0wwSnB2d3M4SkxDa0YtWENXMHNCSjR6cUtINVM5UlhLakF3Mi16ZzJxbDI2djJZRS1aQ1I5OUhjSmxuOTR6UDhVN3ZVemM4M1oxdGJsak51ck5zSnp1dXp3UVp2dWNrTk9PSjd3cDF4VkpyM1BtdkdldUdpS1E1cm8wWkxzSVk0U3JoV2xVbWNXZWFtS2liVXBR?oc=5"
-      },
-      {
-        "date": "2026-11-17",
-        "title": "argenx expands use of Cradle's AI protein-design platform",
-        "source": "Dealroom",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeUQ0QjlseHhqQkw4ek5IRm9FeGtwNG45OFduQ0RaTzhtbnN6d05CYnE3b0pGN2pDSmk2ZUo0Wl9oOGhXclVsY1NYZVFCYU4zSkF0cXZaNGVWYU9sTDhqQmozaFRkVk04WEpGNFdCZmhGT0VEUUpFZEFoZVFaYmpkLXhCSWZKdkp3aUNxMnhMYnprdVl0b0E?oc=5"
-      },
-      {
-        "date": "2026-11-05",
-        "title": "UCB Partners With Cradle to Apply AI Across Antibody Discovery and Engineering",
-        "source": "BioPharm International",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN0lLU1JqXzJnNHhnWGx4eUx6Q18zYU1jX3JSOFlYNTZnTkdFNWpISzNMZ3JNUTBDZnBYVHprRktJVmJZMThLRWRaaG42R0F4bmRBaHk5NTYxalJqZ1ZrU18zMHhocjgtMkxxVDd1bXAtbFJvejBSbHhiRDhCU0xlQl9vbzNlNUNKQUxhU1h2V2hYQkloWDc4RkxjbFZwUVdSaFRQS2tnVjlVSU5NdU5mWGVrV19YaHVKMDRIU3hn?oc=5"
-      }
-    ],
-    "Mandrake": [
-      {
-        "date": "2026-12-10",
-        "title": "Small enzymes, big ambitions: Mandrake Bio targets a breakthrough in crop gene editing",
-        "source": "AgFunderNews",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUGptT3Y5TkJTR1dVSHVwNlZWWnBfOFJYTnkwY1hRSW4zNWFHYS1tNHZoamo1eWtmTWZPQUhSR19SSGFuSjVqWmI1R0Z0b0xpNldmN2t6eXVRZDhjV0dObTlUcmFNd0JLQzk2YWFnU1JZT0xkNmZyaklpNEZjT0xoOXR3Rk9QOXZBSF83WEZNMUhPdTduZVR5RXB2YkFRR0FLdmcydVdvbFdieVk1TXc?oc=5"
-      },
-      {
-        "date": "2026-12-10",
-        "title": "Mandrake Bio opens Genome data for AI-led gene editing",
-        "source": "BusinessLine",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbGJxWjR0NDZJbjFpYU5HWkFBdHZRREJ5Mm04ZDRiQllDTUtIZGJGaHA5eVVZbFY4bV8yRFpXNjBRSHo4WVBITVdscnpra2EtWjVyZzAzcjFwUWExQ2RRQzB2S3pPVGFzM096SURMZGM5YkJOa1BrV2lfWXJzdEstNUZrMXU4U1o1VjRwNEhPVmV5aE5oWU43UGVXTVNzNXFYclZjM0lFb2J0UkdlZTFQaGQ0QlpUQTFpTGZ6S2lra3NGMzFYak9iQzJFRDV5SE9BeGd1bXlfek3SAd8BQVVfeXFMUHRPcHlzYWs4Q0tmU2p3QkxpX3EyY093QmFjTEczMXdGRU94bk13cVhEbDN5RHBXR0N4cWVZcHk1V1ZPWFZ1WDhrNjkwME03UWxiY0dNa2ZDeVNwamlVWEdUX0pMekg0R3ptMkliYzB4YnBGT1Z6N2xnMF92REZuUUpKSjJlVjdFMUVxdkd6VE5zOFdJbHFncjFKazJaLXNpUmFSS3ViYnNFaUtHNkZzd3h5QllKNjB2ZFVvWjAxOWZteG1nVzJlVTRENVZQVkduS0dJbnZWSHB6OEVTNDVwNA?oc=5"
-      },
-      {
-        "date": "2026-12-10",
-        "title": "Mandrake Bio Opens TerraBase Protein Data for AI Research",
-        "source": "Voice of Healthcare",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTnZ4bWdMSTR0MkRUVi1wLXphS0ppaDRmNmtCZ3NkdDVHR244NlZQZDJQM3RjczktUHNjcC0ta0ZTa0EzQ29iZFJqQ2hKUFV0STA4cHFlRURra2kyM2EzY2F6V2J2dGJTWWUyN2RWZ1pjaVZJU2M5RG1LMVIzb0IwNC1VMnFSM3l5LUYyeHpiaHF2V25hbWVSREx2YUk?oc=5"
-      },
-      {
-        "date": "2026-12-10",
-        "title": "Mandrake Bio Open-Sources Protein Catalogues for AI-Driven Gene Editing",
-        "source": "NUFFOODS Spectrum",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeFFUQjBuZnJ0Q2FGcVptb2ZKdFJIR3c0Rzg4RmY0Yktqbjc2RHoxam9NUlR3TjY2aHl4Y1hrTm1hakVQU2xTOXlFMUlGV3ZzWFVlaUNiRmp6RFlyS2dNV1NHLVQ4UHp6TVZxdVJZMXRRQWFQZHdWRGxZd1hTelA2cnZaT3ZNQlpmMHo5MWdlekY4enFSM2lyT0JMVmJTWk9UbFFxUzRBMHJvZjRyWkZaa1ZQeDBjcDdJdHc?oc=5"
-      }
-    ],
-    "Prime Medicine": [
-      {
-        "date": "2026-12-24",
-        "title": "Prime Medicine, Inc. (PRME) stock price, news, quote and history",
-        "source": "Yahoo Finance Australia",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiX0tSa1BkVXdFOGNpZkZBcjc0cUxlMU8tbHZTclhjTXJOWTN2b0NueG5tLUVjX3lLc1JINHpaMjlCWEFqMlpYNTlMYWJ1RkRhMUE?oc=5"
-      },
-      {
-        "date": "2026-12-07",
-        "title": "Prime Medicine: Paying For Hope Before The Liver Data (NASDAQ:PRME)",
-        "source": "Seeking Alpha",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSXYzZDgwa1V5UW1LS3NVQ2Qwa09zSHZ0a3MwVWtYVzVLbmdHWm4wdkhBUUd6YkxKVm1rOElULUk4TF9IRWMwc3pXcDdxcFk0X0c2RExhQnJycWpid05idVVNNE9oSExLb05RR2wyU2pLRVhrM1puSy14LWR5d3NmcUhDc2wtX0todGJFY2I4SGZWUkFpQ0xnNFNKNA?oc=5"
-      },
-      {
-        "date": "2026-12-24",
-        "title": "Prime Medicine, Inc. Market Cap – NASDAQ:PRME",
-        "source": "TradingView",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1GLUo5Uy1Bcnh2QktsSkJ4dHJHYnlfT2xVQjRjenRhTFV4UWI5eHFFX2I5UFE4Wk5ncW1MRlBnQmxIeU9BZFlQYU54TVRFMDZ3YUxxVlRzN2plTTlmc2d1Nkp1WFIyczJIWGRZazZJY3Z3R2RCN2poTV9B?oc=5"
-      }
-    ],
-    "Beam Therapeutics": [
-      {
-        "date": "2026-12-12",
-        "title": "Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results",
-        "source": "STAT",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNEZFV1lkN0g1alZDdUxOa0xsRWNOY0FSMGExTVFmNkoyeG9RNjc5Q2ppZXA2MHk1RlB6NGkwLUlRTTdKcmtBU2x3TFNkUzBIek9UQ2Q0WmxZT003UnNMQTFlSE92NW13Q3JBWVUxYkI5M0VYTm83SUN4MWNwV1REQlR4eHRrZjdXbDhGSU9JRDdsRWM?oc=5"
-      },
-      {
-        "date": "2026-12-17",
-        "title": "Beam Therapeutics to Present at 45th Annual J.P. Morgan Healthcare Conference",
-        "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZVVscm43NkMyM2ZJRTZmME1iSmtVamptNW9sTTV5Y1hRUE5Ia2lpV0NIaDRULVY3Z2hXUEJaOGdKcmttUWh2YjZ5VFFVVmJNdEVza3RQMktESlJtZU9uMl9xeF81TU5OYldOd090eUZXMUtGbElDVHhWa2NWc0hNR0xiNEdMT1IyWTkzb3lWb2RZV2xPc1pFMHJyclBGMmc?oc=5"
-      },
-      {
-        "date": "2026-12-29",
-        "title": "One Campaign per Patient, $307,000 a Quarter",
-        "source": "Quantisnow",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVHoybnoyd29fUUltanR6WHAzTUd5c1Vtck01bDJ5bEs0dkZvX1dWSXhvRnFycFVDTkpnSzFfODlucFZoX0FZakRVRVdsbDJHNUJEYktTOUNPSlJZQW5vLTRRQWtRQlFuejZuQ2VSNENCZ1UxWmJtelZpWDZyVXlQUlJNU3NBUEh0cXRWSVI3WmVRMUJkRHpDQkdyYXNlWGh5ZjFuXzZVZ05FM28?oc=5"
-      },
-      {
-        "date": "2026-09-30",
-        "title": "Beam Therapeutics sues base editing rival, claims former scientist stole secrets",
-        "source": "Fierce Biotech",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeXpPZkFDQkFNV0phZmFXdEZMVERKNjF1VmNJSzlFbElNZXVNSjhQN2otSTE2V3NxNmlWREREMndtNEs1dXRDcVN5eXA4THBvMlR2TjBCVDA5elQ2ZnFSRGp6Y0w1NkVLN1EzbmFZREwzajNCem80SDFHeDdMUmxOX0p5N3l0SFBzd1VyMnV3M2xWelcxenE2YWdOd0o1YmdqLTBlcWhqMzc0Zk5iNXZPbFZxY0d5Vmkw?oc=5"
-      }
-    ],
-    "Intellia": [
-      {
-        "date": "2026-12-28",
-        "title": "Intellia Therapeutics Inc (38I.MU) Stock Price, News, Quote & History",
-        "source": "Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wMGk2eGRURk9ubS0xUlFnY2ZfQ0wtaXYyMFpscmJtMnhNMzA1RUQxLVNhcVVJUE43empUOVZiX1RHR3h5Smk4TFcxSzY0ZEVEZkZKSGtKcjR2eExyMF9WSWdmNHdlVW8?oc=5"
-      },
-      {
-        "date": "2026-12-07",
-        "title": "Intellia Therapeutics: Quantifying The Upside Of Its Commercial Inflection Point",
-        "source": "Seeking Alpha",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYlJHZWVMZGQ0RjMwY0NSQzFDNWpGXzFRMDJBa1lNMjU0ay12SWlnMjY0U0JNVDVZbDM5elhncFVyNGVRSzF3N1RYZ3ZocGg5LWREc29IelB5UWVBLTZEcWhlNzBESVpXNmNrTXNUQXdBa3NkdnE0NmxXaURVY2xuRS1xN2M5a0stdV9BZXhyZkxtTUE3enBKWG4yNjRKQ2hIaWcya1hKeUNUdjVZTVdwWDhMSHZMelBsZ3dTNg?oc=5"
-      },
-      {
-        "date": "2026-12-28",
-        "title": "Intellia Therapeutics (NTLA) Stock Still Looks Overvalued On A 92% Five Year Fall",
-        "source": "Simply Wall St",
-        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQU1zellMMTlpVVNaS2JlVXZvenVXQlZYV093Ym81Vl9jTW1hRGllNTFpRVpGamk3OWl5WnlJOFhuMGhLTkRfSS10UGxBSTQ0azBSejRkRTZZcjllbzkxdDdPV09oYS0yVjRDVUJza002U1F4Z2tMNG1lQ3I5akwyRk9hczBoVHBuNWJlSk9SRngzME9RLURMdk5jd3YtOTBXTWx2aFdQRUszYTRrNkZfdk9CNTlUNUFtdTBJX2RKa1FDYVRGLTdNVDNqSXBiZDdRN3NwT3A3TVhBYmZmMERQS2xzcl9Jb09MRmNV0gHwAUFVX3lxTE9Ja3RmTnpwcnZQNnlpUzg3bk5XaWxOWElHNTNwUktmYXBuN2dRN0RQSkxuc04zV3BiUXVyNk9fNy1IY0VCSS1aTlRvRkhaQ2xRNjE2UUd3c1JCUTc0WGtKdTY2U3p6UUcycGZrVVB0cTk1Y0JxaW9xak9vQmpCSmVtWjNTWV9wVnJrU0JXQjBQY05UUkxPVURmNzBxZ3hFUVV2ZjdnakJ2VlVnQzVqYTE0Qnh2clBnUHJpdzhhUXZHWXdrZl9PSFZSeUZ6RktIdmhmZVdveDlYVHZTa0RqQjVCMFlqc2dvdjdweER3NFlDeA?oc=5"
-      },
-      {
-        "date": "2026-12-25",
-        "title": "Intellia Therapeutics, Inc. (NTLA)",
-        "source": "Milk Road",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5FOWttaWdxUTlGUWpCVUlacEMtdjVmSGUyZ0x6UWFsTEFwdEZQalpWcTFNWktfSjRUQVlwMkQtMTJVdFo5SmRxeQ?oc=5"
-      }
-    ],
-    "Jennifer Doudna": [
-      {
-        "date": "2026-10-26",
-        "title": "JENNIFER DOUDNA",
-        "source": "NobelPrize.org",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQY1hIcFBvdDczS3YzR3g5YzA5cG9zWjYyOEdfOHg2RmtFWEJUQUt6VENjYWZCV1d5MFZITWZqRWlBREEwQlFySmxYTEJ1ZUxNRVdKeUQxR0ZORXA2SmJhbFE5RFYtbUVRSzRZMDlHYUV3em13VUNPOElrd1dhdjNOTm45dw?oc=5"
-      },
-      {
-        "date": "2026-12-08",
-        "title": "Nobel Laureate Jennifer Doudna and the Journey of Discovery",
-        "source": "UC San Diego Today",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVzViTWZjV3lvZzY2VGh6by1ndWNCVmZHcHNGMjAzUmVWRjRER1prX1ExcjI5Q1V0N3V6YUNvRHVmb3dOOVFxaWVQSkZDOFZVM3RwMEdBNzJNSkEzOURxekhtUEltZzNUZ2VxZ0JJQ3ZnTUtNM01YU0NISFZRNEk0ZFpwSWhiZ3kza1VQRW80cUdiUQ?oc=5"
-      },
-      {
-        "date": "2026-11-24",
-        "title": "Caribou Biosciences, Berkeley biotech company co-founded by Jennifer Doudna, is closing",
-        "source": "Berkeleyside",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMzRNUjhiVW1acTNOTjVqMWtKOWkydlpfeEJzMGtvSjhiZV9CS1EtNlVIcWpFU2R5UGVnb19HZjYwNjJDdF9lTHZJTmFSbzA5RjBnbzRQUkVTTERhRE1FWmxfNE1HaEpXbGZIQkNZY3lvVjRlV3lrVHg4dTZqa3Fkc3FEbVFPT2ZvYk1wUG9yeE9LLWFGUGhlUWlVSzEzU1RpdExEMl9jcXBaUHY1TWxCVUNWMnh0ajBsYXk1b0UxVVdjTU0?oc=5"
-      }
-    ],
-    "David Liu": [
-      {
-        "date": "2026-10-30",
-        "title": "No Nonsense: David Liu Lauds Progress in Disease-Agnostic Gene Editing at ESGCT",
-        "source": "Genetic Engineering and Biotechnology News",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTTlnRlVKN0pjZFJYYklKdS1HdlNJVjFCdk96UjBSQjdMcG5Sd3h2NlJDN2l0d2RlODVHZzVDQmRqUXAxTFc3OXhFNXROWEJtcHprTjQ3UzBteERiT284NHdCcGhWbmNiTWl1bFJ4QkdpcDNoX3J3QlNhQnMwTnlWZVpZaDFYVUtxall1V04xcXJCbTZEMXl6a1RGYkZ1Uk9iUUNsUGd2X0NuZzFfblA5WHFkclpXSzdkZERZeDVaWHZzaG0zaW5B?oc=5"
-      }
-    ],
-    "Frances Arnold": [
-      {
-        "date": "2026-11-30",
-        "title": "How gaps in biology’s ‘infinite library’ inspired Frances Arnold’s winning work",
-        "source": "Nature",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mRDJfc0JqRU9SSWM1cUFqcTU4TllrdFpUUFhwdm00LVFLcnFhc2RJWnFEUTdHQVVwVmR5Z3pnX01lSFJKUUxFNVVIXy0tUVFfeVMxd3d0Z3dodmdaSFRR?oc=5"
-      },
-      {
-        "date": "2026-10-08",
-        "title": "Nobel laureates Frances Arnold ’79 and Mary Brunkow *91 to receive top alumni awards",
-        "source": "Princeton University",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdEh5VWdWX0htaTlFbDBsRS1BaEpIZVJqVXpUaS02RW1xQlFEVl9ueW42aEVJeEl3dXFVaHZQQ1VwYTVMUFNfRGRuUVNnc2tkUmZDQkhYUzFHWlNzZzdWWTJqOWtLdWJUMWlSVzZjMGktclBEdDJOWlRzSUdxTzBRbUNGYzhpTVBFcTIyU3lOWDZJU1ItYTd5Y0dtaWpKQkEzSkFvWmNXVjlXcnVDT1dESHRrQlpCRGFCbllkZHZB?oc=5"
-      },
-      {
-        "date": "2026-11-04",
-        "title": "Princeton to honor Nobel laureates Frances Arnold ’79 and Mary Brunkow GS ’91 at Alumni Day 2027",
-        "source": "The Daily Princetonian",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZFhXOURXb1g0Z1JyQjZ1d05IRy05enJNeVE2NDJMWmNrTTNsTEF1MkZnc3dTS21jRVNGdG96SVFvUC1kcV9Gay05Y24tN09IV3QzeU43U1JKeXlQdF9NaV9sSGxJT1pBcWNxd2V5V2VrbXhoT2Vmb3RRTzVBeWFSZkNkU1hoOWpPWjFNUUhYcktKMFJaa0hhOGdYaU5QS3FnMllsUzlXZDF1UXhPSHVBeHFXbXFNclpLN2ZTT2J0OUI3dGh1RjdfSzNBa0t6YjV5TmhBNUlGVTg?oc=5"
-      }
-    ],
-    "Stef van Grieken": [
-      {
-        "date": "2026-10-01",
-        "title": "Hansa Biopharma taps Cradle’s AI to design next-generation autoimmune therapeutics",
-        "source": "R&D World",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQanRQOG9TTHdSV2dSREpVUGt4aUVrWG55Z3BYeTJkLXg1aVZXRFJSNk9fckk2bU40eWRoQUEwbUxzVGtEd2dqaU45RnRiMnVaUG95MTl2RTZEbnFkWDZsLS1iQThldXNwYmF6Vm03clNTUHZkLTVLOG04Zi1ZOWgwRkZCVWVoTWpiQktFaDRqdkZIanNiYkVIeWJVaE92djZPLTk0WXJYV0QyNDBXemlPVXZ3?oc=5"
-      }
-    ],
-    "Nathan Benaich": [
-      {
-        "date": "2026-10-08",
-        "title": "The State of AI Report 2026",
-        "source": "Air Street Press",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16enFaeDhNVU92Mk13eWR5QUtiQ0VYRjhPTVhOdXNtTk83RHBwWEJIYUdlTk90emV6TzZzUDdubldYc0dlbWZJQVktTXdaeFB1eEhwVU8zMjFtZw?oc=5"
-      },
-      {
-        "date": "2026-12-23",
-        "title": "Our investment in Avartha",
-        "source": "Air Street Press",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwaHNhSDMzY05xcFZraFlyU2QzZWlYRmI2R1FDZHVhdm9KTzVEUEF6ZGtKamlwQTd4dDFsMV9iYkU0VXV3RnVZcTFsMU45d3hfR0ZmbkZwcFcwVGdDMnpsQldIeU56QQ?oc=5"
-      },
-      {
-        "date": "2026-10-18",
-        "title": "Join us 10/27 in NYC for the State of AI 2026 meetup",
-        "source": "Air Street Press",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yUHV5Z0ZCbHBicmNhazYxbVpnYUZtREZ6RVZENU9sUkt6aWlETGtjVEhDTEdZT2FzdFVtVEM5dkxRWFhUbXZGM3VnaDVGa1luOEEtTnpn?oc=5"
-      },
-      {
-        "date": "2026-11-20",
-        "title": "Our investment in LATO",
-        "source": "Air Street Press",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1oX2RiXzNYc0Qycm9HdGJwVklXX0JJeUJsTTktMkF0SVlLUmpZUGRmMlYySUNHMlUtcmNQS3RMOEhQeHFGbDNJZ1hSTnlnME1qdlBibGZjaDgtV2NMU1k1aTJTc3V6UGdvWDVIYVRFUmdOa2czUWNlRg?oc=5"
-      }
-    ],
-    "Jamin Ball": [
-      {
-        "date": "2026-11-06",
-        "title": "Anthropic's $81 Billion Loss Is Mostly a Paper Number, Altimeter's Jamin Ball Says Ahead of Nasdaq Debut",
-        "source": "BigGo Finance",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LY00zcmRveWxBUTNqdl9uMGE3QTNvNGFxanI1eEd5TXo2TGQ0aVUyZzRNaGxMWkdFVmpWU05mVmV6TWpJbWxjeUY1aThReGdOTEUwRXktZTNIX00?oc=5"
-      },
-      {
-        "date": "2026-11-07",
-        "title": "How Anthropic’s IPO Could Help Finance Its GPUs — Jamin Ball, Altimeter｜Latent Space",
-        "source": "finance.biggo.com",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KRnJULVdlMTBsQzdHSVpDLXgwR3dTOTA2bFlYOHp4TXB3YUdMZGtaM1BaX0FZSVliUmtvQjlwTm84SlJEZXZYWTJndzNtMUhTZ29hSk1vcWV0bW1YWXA0?oc=5"
-      }
-    ],
-    "Johnny Hu": [
-      {
-        "date": "2026-11-16",
-        "title": "Menlo Ventures’ 2026 State of AI in Healthcare Report: Healthcare",
-        "source": "The National Law Review",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVW5ERkFGUGxSRzFIdFJLaHV5WU5kSWtnSHQ3QkpGTHcwWnNVWEcyRGFiUWdmMzZaaXZuVDl6VlFqRW9IY1lPVGRjRlRzTlhEWGpmODlxc0pibUJsOEdTSEFLLU5jaVdZLTI3d2VfeWlzTXBWaGU5YVIzWHU2ZTdaejNnUUhTU2tmWU5adTNXV3l1aXExNXNDNDhpMERRNnBraVJfRWhzNVNVTTBQdXIzeWhTVnA?oc=5"
-      },
-      {
-        "date": "2026-11-16",
-        "title": "2026: The State of AI in Healthcare",
-        "source": "Menlo Ventures",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WLWtISHAxQTdueDJQR3kwVVlRc1JIeGw5T3EwVzY5a1I1MnREcFdKUzFjSjA4OUM3UlZIVG5YakJMMUgxaHhvMVRjWlRWN1drTVowTUtWZTJqLV9VUUFHRGNicE1UMGRMLVNtbGs5OVo2TXdDamc?oc=5"
-      }
-    ]
-  },
+  "entity_news": {},
   "labs": [
     {
       "name": "Doudna lab / IGI",
-      "latest": null
+      "latest": {
+        "title": "Evolution of Food Science: Bridging Tradition and Innovation",
+        "date": "2027-07-27",
+        "url": "https://doi.org/10.52403/ijrr.20260755"
+      }
     },
     {
       "name": "Liu lab (Broad)",
-      "latest": null
+      "latest": {
+        "title": "Ecological engineering to restore canopy connectivity and mitigate road-induced habitat fragmentation in tropical rainforests",
+        "date": "2027-04-01",
+        "url": "https://doi.org/10.22034/gjesm.2027.02.18"
+      }
     },
     {
       "name": "Knott lab (Monash)",
-      "latest": null
+      "latest": {
+        "title": "Structural studies suggest CCDC127 as a novel membrane contact site protein in mitochondria",
+        "date": "2026-12-22",
+        "url": "https://doi.org/10.1038/s44319-026-01038-2"
+      }
     },
     {
       "name": "Baker / IPD (UW)",
-      "latest": null
+      "latest": {
+        "title": "Exploring the mechanism of Gancao Xiexin decoction in treating prediabetes based on network pharmacology, molecular docking, and animal experiments",
+        "date": "2027-12-21",
+        "url": "https://doi.org/10.25135/rnp.2607.3974"
+      }
     },
     {
       "name": "Arc Institute",
-      "latest": null
+      "latest": {
+        "title": "Epidural autologous platelet-rich plasma in a french bulldog with chronic spinal cord dysfunction associated with vertebral malformations: a case report",
+        "date": "2027-01-15",
+        "url": "https://doi.org/10.46419/cvj.58.1.5"
+      }
     }
   ]
 }
